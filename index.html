@@ -822,15 +822,53 @@
       background: rgba(0, 22, 19, 0.55);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 11px;
-      padding: 10px 8px 6px;
+      padding: 10px 10px 8px;
       margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .organic-top-label {
+      display: flex;
+      justify-content: flex-end;
+      direction: ltr;
+      padding: 0 4px 4px;
+    }
+
+    .organic-end-badge {
+      direction: rtl;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #8BE4D7;
+      background: rgba(139, 228, 215, 0.12);
+      border: 1px solid rgba(139, 228, 215, 0.24);
+      padding: 2px 9px;
+      border-radius: 999px;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .organic-svg-stage {
+      position: relative;
+      width: 100%;
     }
 
     .organic-svg {
       width: 100%;
       height: auto;
       display: block;
-      overflow: visible;
+    }
+
+    .organic-start-label {
+      position: absolute;
+      left: 6px;
+      bottom: 28%;
+      direction: rtl;
+      font-size: 10.8px;
+      font-weight: 600;
+      color: #9BBAB4;
+      line-height: 1.2;
+      white-space: nowrap;
+      pointer-events: none;
     }
 
     .organic-curve-path {
@@ -1606,38 +1644,42 @@
                 </div>
 
                 <div class="organic-svg-wrap">
-                  <svg class="organic-svg" viewBox="0 0 320 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار رشد پیوسته و ارگانیک صفحه توان ماشین پویا در چهار ماه تا نزدیک هزار مخاطب هدف">
-                    <defs>
-                      <linearGradient id="organicFill" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#8BE4D7" stop-opacity="0.34" />
-                        <stop offset="100%" stop-color="#8BE4D7" stop-opacity="0.0" />
-                      </linearGradient>
-                      <linearGradient id="organicStroke" x1="0" y1="0" x2="1" y2="0">
-                        <stop offset="0%" stop-color="#48A89B" />
-                        <stop offset="100%" stop-color="#8BE4D7" />
-                      </linearGradient>
-                    </defs>
+                  <div class="organic-top-label">
+                    <span class="organic-end-badge" dir="rtl">~۱٬۰۰۰ مخاطب هدف</span>
+                  </div>
 
-                    <line x1="12" y1="22" x2="308" y2="22" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
-                    <line x1="12" y1="56" x2="308" y2="56" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
-                    <line x1="12" y1="90" x2="308" y2="90" stroke="rgba(255,255,255,0.12)" />
+                  <div class="organic-svg-stage">
+                    <svg class="organic-svg" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار رشد پیوسته و ارگانیک صفحه توان ماشین پویا در چهار ماه تا نزدیک هزار مخاطب هدف">
+                      <defs>
+                        <linearGradient id="organicFill" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#8BE4D7" stop-opacity="0.34" />
+                          <stop offset="100%" stop-color="#8BE4D7" stop-opacity="0.0" />
+                        </linearGradient>
+                        <linearGradient id="organicStroke" x1="0" y1="0" x2="1" y2="0">
+                          <stop offset="0%" stop-color="#48A89B" />
+                          <stop offset="100%" stop-color="#8BE4D7" />
+                        </linearGradient>
+                      </defs>
 
-                    <path class="organic-area-path"
-                      d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18 L 304 90 Z"
-                      fill="url(#organicFill)" />
+                      <line x1="12" y1="14" x2="308" y2="14" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
+                      <line x1="12" y1="48" x2="308" y2="48" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
+                      <line x1="12" y1="82" x2="308" y2="82" stroke="rgba(255,255,255,0.12)" />
 
-                    <path class="organic-curve-path"
-                      d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18"
-                      stroke="url(#organicStroke)" stroke-width="3.2" stroke-linecap="round" />
+                      <path class="organic-area-path"
+                        d="M 14 82 C 65 80, 108 73, 152 59 C 198 44, 244 26, 304 12 L 304 82 Z"
+                        fill="url(#organicFill)" />
 
-                    <circle cx="14" cy="90" r="3.5" fill="#48A89B" />
-                    <circle cx="110" cy="79" r="3.5" fill="#63C2B5" />
-                    <circle cx="206" cy="49" r="3.8" fill="#7BD6C9" />
-                    <circle cx="304" cy="18" r="5" fill="#8BE4D7" stroke="#002420" stroke-width="2" />
+                      <path class="organic-curve-path"
+                        d="M 14 82 C 65 80, 108 73, 152 59 C 198 44, 244 26, 304 12"
+                        stroke="url(#organicStroke)" stroke-width="3.2" stroke-linecap="round" />
 
-                    <text x="298" y="11" text-anchor="end" fill="#8BE4D7" font-size="10.5" font-weight="700" font-family="Vazirmatn, Tahoma, sans-serif">~۱٬۰۰۰ مخاطب هدف</text>
-                    <text x="16" y="81" text-anchor="start" fill="#8FB3AD" font-size="9.5" font-family="Vazirmatn, Tahoma, sans-serif">شروع فعالیت</text>
-                  </svg>
+                      <circle cx="14" cy="82" r="3.5" fill="#48A89B" />
+                      <circle cx="110" cy="71" r="3.5" fill="#63C2B5" />
+                      <circle cx="206" cy="41" r="3.8" fill="#7BD6C9" />
+                      <circle cx="304" cy="12" r="5" fill="#8BE4D7" stroke="#002420" stroke-width="2" />
+                    </svg>
+                    <span class="organic-start-label" dir="rtl">شروع فعالیت</span>
+                  </div>
 
                   <div class="organic-axis-labels">
                     <span>ماه ۱</span>
