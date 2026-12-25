@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D110F" />
+  <title>مهران سجادیان | استراتژیست بازاریابی و معمار سیستم جذب مشتری</title>
+  <meta name="description" content="پورتفولیوی تخصصی مهران سجادیان؛ طراحی سیستم جذب مشتری، تولید محتوای هدفمند و رشد فروش برای کسب‌وکارهای صنعتی و تجاری." />
+
+  <!-- فونت فارسی وزیرمتن با بارگذاری سریع و فالبک سیستمی -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #F6F8F6;
+      --surface: #FFFFFF;
+      --ink: #0D110F;
+      --ink-secondary: #46504B;
+      --ink-muted: #707B75;
+      --border: #E2E7E4;
+      --border-strong: #CBD3CE;
+      --green-dark: #0F4C32;
+      --green: #146C43;
+      --green-bright: #198754;
+      --green-soft: #E9F5EE;
+      --green-border: #C3E3D0;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 2px 10px rgba(13, 17, 15, 0.04);
+      --shadow-md: 0 10px 30px rgba(13, 17, 15, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Vazirmatn', 'IRANSans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      font-size: 15px;
+      padding-bottom: 96px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 580px;
+      margin: 0 auto;
+      padding: 20px 16px 24px;
+    }
+
+    /* نوار بالای صفحه */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding: 0 4px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--green-bright);
+      box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.16);
+      flex-shrink: 0;
+    }
+
+    .save-contact-mini {
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .save-contact-mini:hover {
+      background: var(--ink);
+      color: var(--surface);
+      border-color: var(--ink);
+    }
+
+    /* کارت معرفی اصلی (هیرو) */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--green-bright), var(--green-dark), var(--ink));
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-dark);
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .hero-role {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--green);
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin-bottom: 22px;
+      text-align: justify;
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-green {
+      background-color: var(--green);
+      color: #FFFFFF;
+    }
+
+    .btn-green:hover {
+      background-color: var(--green-dark);
+    }
+
+    .btn-dark {
+      background-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .btn-dark:hover {
+      background-color: #232A26;
+    }
+
+    .btn-outline {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background-color: #F2F4F3;
+    }
+
+    /* نوار شاخص‌های کلیدی */
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .metric-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 10px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .metric-value {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .metric-value.accent {
+      color: var(--green);
+    }
+
+    .metric-label {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* عنوان بخش‌ها */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding: 0 4px;
+    }
+
+    .section-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      border-radius: 4px;
+      background-color: var(--green);
+      display: inline-block;
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* کارت‌های مطالعه موردی */
+    .cases-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .case-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* کارت ویژه توان ماشین (ویترین اول صنعتی) */
+    .case-card.featured {
+      background: var(--ink);
+      color: #F4F7F5;
+      border-color: var(--ink);
+    }
+
+    .case-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .case-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .case-category {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    .case-card.featured .case-category {
+      color: #9EB0A6;
+    }
+
+    .case-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .case-card.featured .case-title {
+      color: #FFFFFF;
+    }
+
+    .case-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      border: 1px solid var(--green-border);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .case-card.featured .case-badge {
+      background: rgba(25, 135, 84, 0.2);
+      color: #7CE3B0;
+      border-color: rgba(124, 227, 176, 0.3);
+    }
+
+    .case-body {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    .case-card.featured .case-body {
+      color: #D2DCD6;
+    }
+
+    .case-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: #F1F4F2;
+      color: var(--ink-secondary);
+    }
+
+    .case-card.featured .tag {
+      background: rgba(255, 255, 255, 0.09);
+      color: #E2EBE6;
+    }
+
+    .case-footer {
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .case-card.featured .case-footer {
+      border-top-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green);
+      text-decoration: none;
+      padding: 6px 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .case-link:hover {
+      opacity: 0.8;
+    }
+
+    .case-card.featured .case-link {
+      color: #7CE3B0;
+    }
+
+    .case-link-note {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .case-card.featured .case-link-note {
+      color: #8A9A91;
+    }
+
+    /* محورهای همکاری */
+    .services-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .service-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-content h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .service-content p {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    /* بخش دعوت به اقدام پایانی */
+    .cta-box {
+      background: linear-gradient(145deg, #0D110F 0%, #112A1F 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 20px;
+    }
+
+    .cta-box h2 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .cta-box p {
+      font-size: 13.8px;
+      color: #C9D6CE;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta-box .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .cta-box .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .phone-ltr {
+      direction: ltr;
+      unicode-bidi: embed;
+      display: inline-block;
+    }
+
+    /* فوتر */
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding: 8px 0 4px;
+    }
+
+    /* نوار چسبان پایین صفحه مخصوص موبایل */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 100;
+    }
+
+    .sticky-inner {
+      max-width: 580px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 10px;
+    }
+
+    .sticky-bar .btn {
+      padding: 11px 12px;
+      font-size: 13.5px;
+    }
+
+    /* پنجره راهنما وقتی لینک پروژه هنوز اضافه نشده */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 17, 15, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 200;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 480px;
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+      animation: slideUp 0.2s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .modal-sheet h3 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .modal-sheet p {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    @media (max-width: 400px) {
+      .hero h1 { font-size: 24px; }
+      .hero-actions { grid-template-columns: 1fr; }
+      .metric-value { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- نوار بالایی -->
+    <div class="topbar">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>پورتفولیوی منتخب</span>
+      </div>
+      <button type="button" class="save-contact-mini" id="saveContactBtn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+        ذخیره شماره
+      </button>
+    </div>
+
+    <!-- بخش معرفی -->
+    <section class="hero">
+      <span class="hero-tag">بازاریابی و سیستم جذب مشتری</span>
+      <h1>مهران سجادیان</h1>
+      <p class="hero-role">استراتژیست بازاریابی و معمار سیستم جذب مشتری</p>
+      <p class="hero-desc">
+        به کسب‌وکارهای صنعتی و تجاری کمک می‌کنم مزیت‌های تخصصی خود را به زبان قابل درک و اقتصادی برای خریدار ترجمه کنند، با تولید محتوای هدفمند اعتماد بسازند و مسیر جذب مخاطب را به سرنخ‌های واقعی و فروش قابل اندازه‌گیری متصل کنند.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A7%D8%B2%20%D8%B7%D8%B1%DB%8C%D9%82%20%DA%A9%D8%A7%D8%B1%D8%AA%20%D9%88%DB%8C%D8%B2%DB%8C%D8%AA%20%D9%88%20%D9%BE%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%DB%8C%D9%88%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          پیام در واتساپ
+        </a>
+        <a class="btn btn-dark" href="tel:+989154943498">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          تماس مستقیم
+        </a>
+      </div>
+    </section>
+
+    <!-- نوار دستاوردها -->
+    <section class="metrics-strip" aria-label="خلاصه دستاوردها">
+      <div class="metric-box">
+        <div class="metric-value accent">۲۰۰٪+</div>
+        <div class="metric-label">رشد فروش در ماه نخست</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-value">۳ تا ۴ میلیون</div>
+        <div class="metric-label">بازدید ارگانیک ویدیویی</div>
+      </div>
+      <div class="metric-box">
+        <div class="metric-value">جذب لید</div>
+        <div class="metric-label">در بازار ماشین‌آلات صنعتی</div>
+      </div>
+    </section>
+
+    <!-- بخش مطالعات موردی -->
+    <div class="section-head">
+      <h2 class="section-title">پرونده‌های منتخب همکاری</h2>
+      <span class="section-sub">۴ تجربه اجرایی</span>
+    </div>
+
+    <section class="cases-list">
+      <!-- پرونده ۱: توان ماشین پویا -->
+      <article class="case-card featured">
+        <div class="case-top">
+          <div class="case-meta">
+            <span class="case-category">صنعت ماشین‌سازی و خطوط تولید</span>
+            <h3 class="case-title">توان ماشین پویا</h3>
+          </div>
+          <span class="case-badge">جذب خریداران جدی در نمایشگاه</span>
+        </div>
+        <p class="case-body">
+          در بازار ماشین‌آلات صنعتی چندمیلیاردی با چرخه فروش طولانی، تولید محتوای تخصصی در اینستاگرام، ترجمه مزیت‌های فنی به زبان اقتصادی و پروپوزال‌های توجیه درآمدی، و طراحی قیف غربالگری مخاطب اجرا شد. خروجی عملی این سیستم، ایجاد اعتماد در سطح مدیران صنعتی، دریافت ورودی معنادار سرنخ و مراجعه مستقیم خریداران هدفمند به غرفه در نمایشگاه بین‌المللی چمران بود.
+        </p>
+        <div class="case-tags">
+          <span class="tag">استراتژی جذب لید صنعتی</span>
+          <span class="tag">تولید محتوای اینستاگرام</span>
+          <span class="tag">پروپوزال توجیه اقتصادی</span>
+        </div>
+        <div class="case-footer">
+          <a href="#" class="case-link" data-project="tavan_machine" data-title="توان ماشین پویا">
+            <span>مشاهده نمونه‌کارهای این پروژه</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <span class="case-link-note">نمونه‌کار و مستندات</span>
+        </div>
+      </article>
+
+      <!-- پرونده ۲: لیلی بختیاری -->
+      <article class="case-card">
+        <div class="case-top">
+          <div class="case-meta">
+            <span class="case-category">روانشناسی و خدمات تخصصی</span>
+            <h3 class="case-title">لیلی بختیاری</h3>
+          </div>
+          <span class="case-badge">۲۰۰٪ رشد فروش در ماه اول</span>
+        </div>
+        <p class="case-body">
+          این مجموعه پیش از شروع همکاری، صفحه اینستاگرام و تعدادی دنبال‌کننده داشت اما به دلیل انتشار بسیار محدود و نبود مسیر فروش منظم، درآمد آن بسیار پایین بود. با ورود من، طراحی تقویم محتوایی هدفمند و یک ماه اجرای منسجم و پرقدرت، ظرفیت نهفته صفحه فعال شد و فروش مجموعه در همان ماه نخست ۲۰۰ درصد افزایش یافت.
+        </p>
+        <div class="case-tags">
+          <span class="tag">فعال‌سازی پتانسیل فروش</span>
+          <span class="tag">تولید محتوای مستمر</span>
+          <span class="tag">تبدیل مخاطب به مشتری</span>
+        </div>
+        <div class="case-footer">
+          <a href="#" class="case-link" data-project="leili_bakhtiari" data-title="لیلی بختیاری">
+            <span>مشاهده نمونه‌کارهای این پروژه</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <span class="case-link-note">گزارش و نمونه‌کار</span>
+        </div>
+      </article>
+
+      <!-- پرونده ۳: تی‌آرکی -->
+      <article class="case-card">
+        <div class="case-top">
+          <div class="case-meta">
+            <span class="case-category">خانه هوشمند</span>
+            <h3 class="case-title">مجموعه تی‌آرکی (سروش سجادیان)</h3>
+          </div>
+          <span class="case-badge">محتوا و یکپارچه‌سازی برند</span>
+        </div>
+        <p class="case-body">
+          در کنار تولید محتوای تبلیغاتی برای معرفی خدمات و راهکارهای خانه هوشمند، روی سامان‌دهی و یکپارچه‌سازی لحن ارتباطی، مکاتبات رسمی و اسناد تجاری درون‌سازمانی همکاری شد تا برند در تمام نقاط تماس با مشتریان و شرکای کاری، تصویری منسجم و حرفه‌ای نمایش دهد.
+        </p>
+        <div class="case-tags">
+          <span class="tag">تولید محتوای تجاری</span>
+          <span class="tag">یکپارچه‌سازی اسناد سازمانی</span>
+          <span class="tag">هویت ارتباطی برند</span>
+        </div>
+        <div class="case-footer">
+          <a href="#" class="case-link" data-project="trk" data-title="مجموعه تی‌آرکی">
+            <span>مشاهده نمونه‌کارهای این پروژه</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <span class="case-link-note">محتوا و اسناد</span>
+        </div>
+      </article>
+
+      <!-- پرونده ۴: بهار صالح‌نیا -->
+      <article class="case-card">
+        <div class="case-top">
+          <div class="case-meta">
+            <span class="case-category">تولید محتوای آموزشی و رسانه‌ای</span>
+            <h3 class="case-title">بهار صالح‌نیا</h3>
+          </div>
+          <span class="case-badge">۳ تا ۴ میلیون بازدید ویدیو</span>
+        </div>
+        <p class="case-body">
+          همکاری مستمر در ایده‌پردازی، طراحی ساختار روایت و تولید مجموعه‌ای از ویدیوهای آموزشی؛ یکی از خروجی‌های شاخص این همکاری به ۳ تا ۴ میلیون بازدید رسید که بیانگر تسلط بر استاندارد بصری، ریتم آموزشی و حفظ توجه مخاطب در مقیاس گسترده است.
+        </p>
+        <div class="case-tags">
+          <span class="tag">ایده‌پردازی محتوایی</span>
+          <span class="tag">تولید ویدیوهای آموزشی</span>
+          <span class="tag">استاندارد تولید رسانه‌ای</span>
+        </div>
+        <div class="case-footer">
+          <a href="#" class="case-link" data-project="bahar_salehnia" data-title="بهار صالح‌نیا">
+            <span>مشاهده ویدیو و نمونه‌کار</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+          <span class="case-link-note">ویدیوی منتخب</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- محورهای همکاری -->
+    <div class="section-head">
+      <h2 class="section-title">دامنه همکاری و خدمات</h2>
+      <span class="section-sub">از استراتژی تا اجرا</span>
+    </div>
+
+    <section class="services-list">
+      <div class="service-item">
+        <div class="service-num">۰۱</div>
+        <div class="service-content">
+          <h3>ممیزی و طراحی نقشه راه جذب مشتری</h3>
+          <p>بررسی دقیق وضعیت فعلی، شناسایی نقاط از دست رفتن مخاطب و تدوین برنامه اجرایی متناسب با مدل فروش مجموعه شما.</p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-num">۰۲</div>
+        <div class="service-content">
+          <h3>تولید محتوای استراتژیک و یکپارچه‌سازی اسناد</h3>
+          <p>تبدیل مزیت‌های فنی و تخصصی به ویدیوهای تحلیلی و محتوای اینستاگرام، در کنار یکدست‌سازی پروپوزال‌ها و ارتباطات تجاری برند.</p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-num">۰۳</div>
+        <div class="service-content">
+          <h3>معماری قیف و غربالگری خریداران جدی</h3>
+          <p>تفکیک مخاطبان کنجکاو از خریداران واقعی تا واحد فروش زمان خود را صرف مذاکره با سرنخ‌های آماده و هدفمند کند.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- دعوت به اقدام پایانی -->
+    <section class="cta-box">
+      <h2>درخواست ممیزی کوتاه سیستم جذب مشتری</h2>
+      <p>
+        اگر می‌خواهید بدانید در مسیر محتوا، تبلیغات و جذب مشتری مجموعه شما دقیقاً کجا فرصت فروش از دست می‌رود، برای یک گفت‌وگوی کوتاه در واتساپ پیام دهید یا تماس بگیرید.
+      </p>
+      <div class="cta-buttons">
+        <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D9%85%DB%8C%D8%B2%DB%8C%20%DA%A9%D9%88%D8%AA%D8%A7%D9%87%20%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%20%D8%AC%D8%B0%D8%A8%20%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
+          ارسال پیام در واتساپ
+        </a>
+        <a class="btn btn-outline" href="tel:+989154943498">
+          تماس مستقیم: <span class="phone-ltr">0915 494 3498</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      مهران سجادیان &bull; <span class="phone-ltr">0915 494 3498</span>
+    </footer>
+  </main>
+
+  <!-- نوار ارتباط سریع ثابت در پایین صفحه -->
+  <nav class="sticky-bar" aria-label="ارتباط سریع">
+    <div class="sticky-inner">
+      <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A7%D8%B2%20%D8%B7%D8%B1%DB%8C%D9%82%20%D9%BE%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%DB%8C%D9%88%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
+        پیام در واتساپ
+      </a>
+      <a class="btn btn-dark" href="tel:+989154943498">
+        تماس مستقیم
+      </a>
+    </div>
+  </nav>
+
+  <!-- پنجره دریافت نمونه‌کار در صورت خالی بودن لینک -->
+  <div class="modal-backdrop" id="linkModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <h3 id="modalTitle">مشاهده نمونه‌کار پروژه</h3>
+      <p id="modalDesc">برای دریافت لینک مستقیم و فایل‌های منتخب این پروژه، کافی است یک پیام در واتساپ ارسال کنید.</p>
+      <div class="modal-actions">
+        <a id="modalWhatsappBtn" class="btn btn-green" href="#" target="_blank" rel="noopener">دریافت نمونه‌کار در واتساپ</a>
+        <button type="button" class="btn btn-outline" id="closeModalBtn">بستن</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================================
+       تنظیم لینک نمونه‌کارها (هر زمان آماده بود آدرس را داخل گیومه بگذارید)
+       مثال: tavan_machine: "https://aparat.com/..."
+       اگر خالی بماند، کلیک روی دکمه کاربر را به واتساپ شما برای دریافت نمونه‌کار هدایت می‌کند.
+    ============================================================ */
+    const PROJECT_LINKS = {
+      tavan_machine: "",    // لینک نمونه‌کار توان ماشین پویا
+      leili_bakhtiari: "",  // لینک نمونه‌کار لیلی بختیاری
+      trk: "",              // لینک نمونه‌کار مجموعه تی‌آرکی
+      bahar_salehnia: ""    // لینک ویدیوی بهار صالح‌نیا
+    };
+
+    const PHONE_INTL = "989154943498";
+
+    // مدیریت کلیک روی لینک‌های نمونه‌کار
+    const modal = document.getElementById("linkModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDesc = document.getElementById("modalDesc");
+    const modalWhatsappBtn = document.getElementById("modalWhatsappBtn");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+
+    document.querySelectorAll(".case-link").forEach((linkEl) => {
+      const key = linkEl.dataset.project;
+      const projectTitle = linkEl.dataset.title;
+      const targetUrl = (PROJECT_LINKS[key] || "").trim();
+
+      if (targetUrl) {
+        linkEl.href = targetUrl;
+        linkEl.target = "_blank";
+        linkEl.rel = "noopener noreferrer";
+      } else {
+        linkEl.addEventListener("click", (e) => {
+          e.preventDefault();
+          modalTitle.textContent = "نمونه‌کار پروژه " + projectTitle;
+          modalDesc.textContent = "فایل‌ها و ویدیوهای منتخب پروژه «" + projectTitle + "» آماده ارسال است. برای مشاهده مستقیم، در واتساپ پیام دهید.";
+          const msg = encodeURIComponent("سلام آقای سجادیان، از طریق پورتفولیو پیام می‌دهم. مایل به مشاهده نمونه‌کار پروژه " + projectTitle + " هستم.");
+          modalWhatsappBtn.href = "https://wa.me/" + PHONE_INTL + "?text=" + msg;
+          modal.classList.add("open");
+        });
+      }
+    });
+
+    closeModalBtn.addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+
+    // دکمه ذخیره مستقیم شماره در مخاطبین گوشی (vCard)
+    document.getElementById("saveContactBtn").addEventListener("click", () => {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:سجادیان;مهران;;;",
+        "FN:مهران سجادیان",
+        "TITLE:استراتژیست بازاریابی و معمار سیستم جذب مشتری",
+        "TEL;TYPE=CELL:+989154943498",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Mehran-Sajadian.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
