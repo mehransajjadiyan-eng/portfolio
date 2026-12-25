@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0D110F" />
+  <meta name="theme-color" content="#003731" />
   <title>مهران سجادیان | استراتژیست توسعه بازار و جذب مشتری</title>
-  <meta name="description" content="پورتفولیوی تخصصی مهران سجادیان؛ استراتژیست توسعه بازار و جذب مشتری برای کسب‌وکارهای صنعتی و تجاری." />
+  <meta name="description" content="پورتفولیوی تعاملی مهران سجادیان؛ استراتژیست توسعه بازار و جذب مشتری برای کسب‌وکارهای صنعتی و تجاری." />
 
   <!-- فونت فارسی وزیرمتن با بارگذاری سریع و فالبک سیستمی -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -13,24 +13,24 @@
 
   <style>
     :root {
-      --bg: #F5F7F5;
+      --bg: #F4F7F6;
       --surface: #FFFFFF;
-      --ink: #0D110F;
-      --ink-secondary: #46504B;
-      --ink-muted: #6E7973;
-      --border: #E2E7E4;
-      --border-strong: #CBD3CE;
-      --green-dark: #0F4C32;
-      --green: #146C43;
-      --green-bright: #198754;
-      --green-glow: #34D399;
-      --green-soft: #E9F5EE;
-      --green-border: #C3E3D0;
+      --surface-soft: #F5F9F8;
+      --ink: #0D1413;
+      --ink-secondary: #3E4D4A;
+      --ink-muted: #667572;
+      --border: #DFE7E5;
+      --border-strong: #C5D3D0;
+      --green-dark: #002420;
+      --green: #003731;
+      --green-bright: #0A5C52;
+      --green-soft: #E8F2F0;
+      --green-border: #BED6D1;
       --radius-lg: 20px;
       --radius-md: 14px;
       --radius-sm: 10px;
-      --shadow-sm: 0 2px 10px rgba(13, 17, 15, 0.04);
-      --shadow-md: 0 12px 32px rgba(13, 17, 15, 0.08);
+      --shadow-sm: 0 2px 10px rgba(0, 36, 32, 0.05);
+      --shadow-md: 0 12px 32px rgba(0, 36, 32, 0.1);
     }
 
     * {
@@ -61,24 +61,12 @@
       padding: 18px 16px 24px;
     }
 
-    /* انیمیشن ورود نرم کارت‌ها */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
     /* نوار بالای صفحه */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       padding: 0 2px;
     }
 
@@ -91,7 +79,7 @@
       padding: 6px 12px;
       border-radius: 999px;
       font-size: 12px;
-      font-weight: 500;
+      font-weight: 600;
       color: var(--ink-secondary);
       box-shadow: var(--shadow-sm);
     }
@@ -100,7 +88,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background-color: var(--green-bright);
+      background-color: var(--green);
       position: relative;
       flex-shrink: 0;
     }
@@ -110,7 +98,7 @@
       position: absolute;
       inset: -4px;
       border-radius: 50%;
-      background: rgba(25, 135, 84, 0.28);
+      background: rgba(0, 55, 49, 0.28);
       animation: pulseRing 2s infinite;
     }
 
@@ -123,7 +111,7 @@
     .save-contact-mini {
       background: var(--surface);
       border: 1px solid var(--border-strong);
-      color: var(--ink);
+      color: var(--green);
       font-family: inherit;
       font-size: 12px;
       font-weight: 600;
@@ -137,9 +125,9 @@
     }
 
     .save-contact-mini:hover {
-      background: var(--ink);
+      background: var(--green);
       color: var(--surface);
-      border-color: var(--ink);
+      border-color: var(--green);
     }
 
     /* کارت معرفی اصلی (هیرو) */
@@ -147,11 +135,11 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 26px 22px;
+      padding: 24px 20px;
       box-shadow: var(--shadow-sm);
       position: relative;
       overflow: hidden;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .hero::before {
@@ -161,41 +149,41 @@
       right: 0;
       left: 0;
       height: 4px;
-      background: linear-gradient(90deg, var(--green-bright), var(--green-dark), var(--ink));
+      background: linear-gradient(90deg, var(--green-bright), var(--green), var(--green-dark));
     }
 
     .hero-tag {
       display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--green-dark);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--green);
       background: var(--green-soft);
       border: 1px solid var(--green-border);
       padding: 4px 10px;
       border-radius: 8px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .hero h1 {
-      font-size: 27px;
+      font-size: 26px;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--ink);
+      color: var(--green);
       line-height: 1.3;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .hero-role {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 700;
-      color: var(--green);
-      margin-bottom: 14px;
+      color: var(--green-bright);
+      margin-bottom: 12px;
     }
 
     .hero-desc {
-      font-size: 14.5px;
+      font-size: 14px;
       color: var(--ink-secondary);
-      margin-bottom: 22px;
+      margin-bottom: 18px;
       text-align: justify;
     }
 
@@ -210,10 +198,10 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 16px;
+      padding: 12px 14px;
       border-radius: var(--radius-sm);
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13.8px;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
@@ -240,43 +228,43 @@
     }
 
     .btn-dark:hover {
-      background-color: #232A26;
+      background-color: #1B2926;
     }
 
     .btn-outline {
       background-color: var(--surface);
-      color: var(--ink);
+      color: var(--green);
       border-color: var(--border-strong);
     }
 
     .btn-outline:hover {
-      border-color: var(--ink);
-      background-color: #F2F4F3;
+      border-color: var(--green);
+      background-color: var(--green-soft);
     }
 
     /* نوار شاخص‌های کلیدی زنده */
     .metrics-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 28px;
+      gap: 8px;
+      margin-bottom: 18px;
     }
 
     .metric-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 14px 8px;
+      padding: 12px 6px;
       text-align: center;
       box-shadow: var(--shadow-sm);
     }
 
     .metric-value {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--ink);
       line-height: 1.3;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
       font-variant-numeric: tabular-nums;
     }
 
@@ -285,9 +273,73 @@
     }
 
     .metric-label {
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--ink-muted);
-      line-height: 1.45;
+      line-height: 1.4;
+    }
+
+    /* ========================================
+       نوار تب‌های اصلی تعاملی (چسبان هنگام اسکرول)
+    ======================================== */
+    .main-tabs-wrap {
+      position: sticky;
+      top: 10px;
+      z-index: 60;
+      margin-bottom: 18px;
+    }
+
+    .main-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 5px;
+      box-shadow: 0 8px 24px rgba(0, 36, 32, 0.08);
+    }
+
+    .main-tab-btn {
+      background: transparent;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 6px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .main-tab-btn:hover {
+      color: var(--green);
+    }
+
+    .main-tab-btn.active {
+      background: var(--green);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(0, 55, 49, 0.24);
+    }
+
+    .main-tab-panel {
+      display: none;
+      animation: panelFade 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .main-tab-panel.active {
+      display: block;
+    }
+
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     /* عنوان بخش‌ها */
@@ -295,12 +347,12 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       padding: 0 4px;
     }
 
     .section-title {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 800;
       color: var(--ink);
       display: flex;
@@ -323,12 +375,47 @@
       font-weight: 500;
     }
 
+    /* فیلتر سریع پروژه‌ها */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .filter-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: var(--green-border);
+      font-weight: 700;
+    }
+
     /* کارت‌های مطالعه موردی */
     .cases-list {
       display: flex;
       flex-direction: column;
       gap: 16px;
-      margin-bottom: 30px;
+      margin-bottom: 24px;
     }
 
     .case-card {
@@ -340,15 +427,14 @@
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .case-card:hover {
-      border-color: var(--border-strong);
-      box-shadow: var(--shadow-md);
+    .case-card.hidden-by-filter {
+      display: none;
     }
 
     .case-card.featured {
-      background: linear-gradient(160deg, #0D110F 0%, #111F18 100%);
-      color: #F4F7F5;
-      border-color: #1D3328;
+      background: linear-gradient(160deg, #001F1B 0%, #003731 100%);
+      color: #F4F8F7;
+      border-color: #0A4F47;
     }
 
     .case-top {
@@ -373,7 +459,7 @@
     }
 
     .case-card.featured .case-category {
-      color: #96ABA0;
+      color: #9BBAB4;
     }
 
     .case-title {
@@ -392,9 +478,9 @@
       align-items: center;
       gap: 5px;
       background: var(--green-soft);
-      color: var(--green-dark);
+      color: var(--green);
       border: 1px solid var(--green-border);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       padding: 5px 10px;
       border-radius: 999px;
@@ -402,9 +488,193 @@
     }
 
     .case-card.featured .case-badge {
-      background: rgba(52, 211, 153, 0.14);
-      color: #7CE3B0;
-      border-color: rgba(124, 227, 176, 0.28);
+      background: rgba(130, 221, 208, 0.14);
+      color: #8BE4D7;
+      border-color: rgba(139, 228, 215, 0.3);
+    }
+
+    /* ========================================
+       تب‌های داخلی هر کارت پروژه
+    ======================================== */
+    .card-subtabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      background: #EFF4F3;
+      padding: 4px;
+      border-radius: 11px;
+      margin-bottom: 14px;
+    }
+
+    .case-card.featured .card-subtabs {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .subtab-btn {
+      background: transparent;
+      border: none;
+      border-radius: 8px;
+      padding: 7px 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .case-card.featured .subtab-btn {
+      color: #A9C2BD;
+    }
+
+    .subtab-btn.active {
+      background: var(--surface);
+      color: var(--green);
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(0, 36, 32, 0.08);
+    }
+
+    .case-card.featured .subtab-btn.active {
+      background: var(--green-bright);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    }
+
+    .subtab-panel {
+      display: none;
+      animation: panelFade 0.22s ease;
+    }
+
+    .subtab-panel.active {
+      display: block;
+    }
+
+    /* تایم‌لاین چالش تا اجرا داخل تب دوم هر کارت */
+    .story-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .story-step {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-right: 3px solid var(--green);
+      border-radius: 11px;
+      padding: 11px 13px;
+    }
+
+    .case-card.featured .story-step {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.12);
+      border-right-color: #8BE4D7;
+    }
+
+    .story-step-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--green);
+      margin-bottom: 3px;
+      display: block;
+    }
+
+    .case-card.featured .story-step-label {
+      color: #8BE4D7;
+    }
+
+    .story-step p {
+      font-size: 13.3px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .case-card.featured .story-step p {
+      color: #DDE8E6;
+    }
+
+    /* بخش مستندات و گالری درون‌صفحه‌ای (تب سوم هر کارت) */
+    .deliverables-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .deliverable-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .deliverable-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13.2px;
+      color: var(--ink-secondary);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      border-radius: 10px;
+    }
+
+    .case-card.featured .deliverable-list li {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.11);
+      color: #DDE8E6;
+    }
+
+    .deliverable-check {
+      color: var(--green);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .case-card.featured .deliverable-check {
+      color: #8BE4D7;
+    }
+
+    /* گالری درون‌صفحه‌ای آماده برای عکس‌ها و ویدیوهای کوتاه */
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .media-thumb {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      display: block;
+    }
+
+    .media-video {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #000000;
+      display: block;
+    }
+
+    .inline-proof-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: #EFF4F3;
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .case-card.featured .inline-proof-note {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: #A6C0BB;
     }
 
     /* ========================================
@@ -412,10 +682,10 @@
     ======================================== */
     .proof-chat-box {
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: 14px;
       padding: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .proof-chat-header {
@@ -436,13 +706,13 @@
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #198754, #0F4C32);
+      background: linear-gradient(135deg, #0A5C52, #003731);
       color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      border: 1px solid rgba(124, 227, 176, 0.35);
+      border: 1px solid rgba(139, 228, 215, 0.35);
     }
 
     .proof-sender-info {
@@ -459,14 +729,14 @@
 
     .proof-sender-sub {
       font-size: 11px;
-      color: #93A89D;
+      color: #9BBAB4;
     }
 
     .proof-verified {
       font-size: 10.5px;
       font-weight: 600;
-      color: #7CE3B0;
-      background: rgba(52, 211, 153, 0.12);
+      color: #8BE4D7;
+      background: rgba(139, 228, 215, 0.12);
       padding: 3px 8px;
       border-radius: 999px;
       display: inline-flex;
@@ -475,16 +745,15 @@
     }
 
     .chat-bubble {
-      background: #182921;
-      border: 1px solid rgba(124, 227, 176, 0.22);
+      background: #062A25;
+      border: 1px solid rgba(139, 228, 215, 0.24);
       border-radius: 14px 4px 14px 14px;
       padding: 12px 14px 10px;
-      position: relative;
     }
 
     .chat-bubble p {
-      font-size: 13.5px;
-      color: #ECF4EF;
+      font-size: 13.4px;
+      color: #EDF6F4;
       line-height: 1.7;
       margin-bottom: 6px;
     }
@@ -495,7 +764,7 @@
       justify-content: flex-end;
       gap: 5px;
       font-size: 10.5px;
-      color: #88A697;
+      color: #8FB3AD;
     }
 
     .funnel-flow {
@@ -505,28 +774,27 @@
       gap: 6px;
       margin-top: 10px;
       padding-top: 10px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.12);
+      border-top: 1px dashed rgba(255, 255, 255, 0.14);
       font-size: 11px;
-      color: #B9CCC2;
+      color: #BED4D0;
       flex-wrap: wrap;
     }
 
     .funnel-step {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      justify-content: center;
       background: rgba(255, 255, 255, 0.06);
       padding: 4px 8px;
       border-radius: 7px;
       flex: 1;
-      justify-content: center;
       min-width: 90px;
       text-align: center;
     }
 
     .funnel-step.highlight {
-      background: rgba(52, 211, 153, 0.15);
-      color: #86EBB8;
+      background: rgba(139, 228, 215, 0.16);
+      color: #93ECE0;
       font-weight: 700;
     }
 
@@ -534,22 +802,23 @@
        ویجت ۲: نمودار رشد متحرک (لیلی بختیاری)
     ======================================== */
     .growth-widget {
-      background: #F8FBF9;
+      background: #F5FAF9;
       border: 1px solid var(--green-border);
       border-radius: 14px;
-      padding: 15px 14px;
-      margin-bottom: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
     }
 
     .growth-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
+      gap: 8px;
     }
 
     .growth-title {
-      font-size: 12.5px;
+      font-size: 12.3px;
       font-weight: 700;
       color: var(--ink);
     }
@@ -558,16 +827,17 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 800;
-      color: var(--green-dark);
-      background: #D6F0E1;
+      color: var(--green);
+      background: #D7ECE8;
       padding: 3px 9px;
       border-radius: 999px;
+      white-space: nowrap;
     }
 
     .bar-row {
-      margin-bottom: 12px;
+      margin-bottom: 11px;
     }
 
     .bar-row:last-child {
@@ -598,7 +868,7 @@
     .bar-track {
       width: 100%;
       height: 11px;
-      background: #E4ECE7;
+      background: #E1ECEA;
       border-radius: 999px;
       overflow: hidden;
     }
@@ -607,15 +877,15 @@
       height: 100%;
       width: 0;
       border-radius: 999px;
-      transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .bar-fill.before {
-      background: #9AA8A1;
+      background: #96A8A4;
     }
 
     .bar-fill.after {
-      background: linear-gradient(90deg, var(--green-bright), var(--green-dark));
+      background: linear-gradient(90deg, var(--green-bright), var(--green));
     }
 
     .growth-widget.animated .bar-fill.before {
@@ -633,14 +903,14 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .pillar-chip {
-      background: #F6F8F7;
+      background: #F5F9F8;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 10px 8px;
+      padding: 10px 6px;
       text-align: center;
       display: flex;
       flex-direction: column;
@@ -653,7 +923,7 @@
       height: 28px;
       border-radius: 8px;
       background: var(--green-soft);
-      color: var(--green-dark);
+      color: var(--green);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -667,13 +937,13 @@
     }
 
     /* ========================================
-       ویجت ۴: کارت پست و ویدیوی پربازدید (بهار صالح‌نیا)
+       ویجت ۴: کارت پیش‌نمایش ویدیوی آموزشی (بهار صالح‌نیا)
     ======================================== */
     .reel-card {
       border: 1px solid var(--border);
       border-radius: 15px;
       overflow: hidden;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       background: #FFFFFF;
     }
 
@@ -682,18 +952,21 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 170px;
+      min-height: 158px;
       padding: 14px;
       background:
-        radial-gradient(circle at 20% 20%, rgba(25, 135, 84, 0.45), transparent 55%),
-        radial-gradient(circle at 85% 80%, rgba(15, 76, 50, 0.6), transparent 50%),
-        linear-gradient(135deg, #0D110F 0%, #17241D 100%);
-      text-decoration: none;
+        radial-gradient(circle at 20% 20%, rgba(10, 92, 82, 0.55), transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(0, 55, 49, 0.78), transparent 50%),
+        linear-gradient(135deg, #001B18 0%, #052B26 100%);
       color: #FFFFFF;
       overflow: hidden;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      text-align: right;
+      font-family: inherit;
     }
 
-    /* شاین متحرک ملایم روی پیش‌نمایش ویدیو */
     .reel-preview::after {
       content: "";
       position: absolute;
@@ -724,6 +997,7 @@
     .reel-bottom-row {
       position: relative;
       z-index: 1;
+      width: 100%;
     }
 
     .reel-top-row {
@@ -739,12 +1013,12 @@
       gap: 5px;
       font-size: 11px;
       font-weight: 600;
-      background: rgba(13, 17, 15, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(0, 27, 24, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       backdrop-filter: blur(6px);
       padding: 4px 9px;
       border-radius: 999px;
-      color: #E8F2EC;
+      color: #E8F4F2;
     }
 
     .reel-center {
@@ -752,21 +1026,21 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 14px 0;
+      padding: 12px 0;
       gap: 8px;
     }
 
     .play-btn-circle {
-      width: 52px;
-      height: 52px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      background: rgba(25, 135, 84, 0.92);
+      background: rgba(0, 55, 49, 0.94);
       border: 2px solid rgba(255, 255, 255, 0.85);
       display: flex;
       align-items: center;
       justify-content: center;
       color: #FFFFFF;
-      box-shadow: 0 0 0 8px rgba(25, 135, 84, 0.22);
+      box-shadow: 0 0 0 8px rgba(139, 228, 215, 0.2);
       transition: transform 0.2s ease;
     }
 
@@ -777,7 +1051,7 @@
     .reel-caption {
       font-size: 12.5px;
       font-weight: 700;
-      color: #F2F7F4;
+      color: #F2F8F7;
       text-align: center;
     }
 
@@ -786,13 +1060,13 @@
       align-items: center;
       justify-content: space-between;
       font-size: 11px;
-      color: #B9CCC2;
+      color: #BED4D0;
     }
 
     .reel-stats-bar {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      background: #F8FAF9;
+      background: #F6FAF9;
       border-top: 1px solid var(--border);
     }
 
@@ -825,105 +1099,79 @@
       color: var(--ink-muted);
     }
 
-    /* متن و تگ‌های کارت‌ها */
-    .case-media {
-      width: 100%;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      display: block;
-      object-fit: cover;
-    }
-
     .case-body {
-      font-size: 14px;
+      font-size: 13.8px;
       color: var(--ink-secondary);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       text-align: justify;
     }
 
     .case-card.featured .case-body {
-      color: #D2DCD6;
+      color: #D5E2DF;
     }
 
     .case-tags {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 16px;
     }
 
     .tag {
-      font-size: 11.5px;
+      font-size: 11.3px;
       font-weight: 500;
       padding: 4px 9px;
       border-radius: 6px;
-      background: #F1F4F2;
+      background: #EFF4F3;
       color: var(--ink-secondary);
     }
 
     .case-card.featured .tag {
       background: rgba(255, 255, 255, 0.09);
-      color: #E2EBE6;
+      color: #E3EFEC;
     }
 
-    .case-footer {
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
+    /* دکمه راهنمای حرکت به تب بعدی */
+    .next-tab-cta {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-    }
-
-    .case-card.featured .case-footer {
-      border-top-color: rgba(255, 255, 255, 0.14);
-    }
-
-    .case-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
+      font-family: inherit;
+      font-size: 13.5px;
       font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .next-tab-cta:hover {
+      border-color: var(--green);
       color: var(--green);
-      text-decoration: none;
-      padding: 4px 0;
-      transition: opacity 0.2s ease;
+      background: var(--green-soft);
     }
 
-    .case-link:hover {
-      opacity: 0.8;
-    }
-
-    .case-card.featured .case-link {
-      color: #7CE3B0;
-    }
-
-    .case-link-note {
-      font-size: 11.5px;
-      color: var(--ink-muted);
-    }
-
-    .case-card.featured .case-link-note {
-      color: #8A9A91;
-    }
-
-    /* محورهای همکاری */
+    /* ========================================
+       تب دوم: فرایند کار، خدمات و آکاردئون سؤالات
+    ======================================== */
     .services-list {
       display: flex;
       flex-direction: column;
       gap: 10px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
 
     .service-item {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 16px 18px;
+      padding: 16px;
       display: flex;
       align-items: flex-start;
-      gap: 14px;
+      gap: 13px;
       box-shadow: var(--shadow-sm);
     }
 
@@ -932,7 +1180,7 @@
       height: 32px;
       border-radius: 9px;
       background: var(--green-soft);
-      color: var(--green-dark);
+      color: var(--green);
       font-size: 13px;
       font-weight: 800;
       display: flex;
@@ -950,20 +1198,88 @@
     }
 
     .service-content p {
-      font-size: 13.5px;
+      font-size: 13.4px;
       color: var(--ink-secondary);
       line-height: 1.65;
     }
 
-    /* بخش دعوت به اقدام پایانی */
+    /* آکاردئون تعاملی سؤالات پرتکرار */
+    .accordion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .acc-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .acc-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: right;
+      font-family: inherit;
+      font-size: 13.8px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .acc-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--surface-soft);
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background-color 0.2s ease;
+    }
+
+    .acc-item.open .acc-icon {
+      transform: rotate(180deg);
+      background: var(--green-soft);
+    }
+
+    .acc-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .acc-body-inner {
+      padding: 0 16px 15px;
+      font-size: 13.4px;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+      border-top: 1px solid #EEF3F2;
+      padding-top: 11px;
+    }
+
+    /* ========================================
+       تب سوم: شروع همکاری و ارتباط مستقیم (تلگرام و تماس)
+    ======================================== */
     .cta-box {
-      background: linear-gradient(145deg, #0D110F 0%, #112A1F 100%);
+      background: linear-gradient(145deg, #001B18 0%, #003731 100%);
       color: #FFFFFF;
       border-radius: var(--radius-lg);
       padding: 26px 20px;
       text-align: center;
       box-shadow: var(--shadow-md);
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
     .cta-box h2 {
@@ -973,8 +1289,8 @@
     }
 
     .cta-box p {
-      font-size: 13.8px;
-      color: #C9D6CE;
+      font-size: 13.6px;
+      color: #CCE0DC;
       margin-bottom: 20px;
       line-height: 1.7;
     }
@@ -985,14 +1301,44 @@
       gap: 10px;
     }
 
+    .cta-box .btn-green {
+      background-color: var(--green-bright);
+    }
+
+    .cta-box .btn-green:hover {
+      background-color: #0D7064;
+    }
+
     .cta-box .btn-outline {
       background: rgba(255, 255, 255, 0.08);
       color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.24);
     }
 
     .cta-box .btn-outline:hover {
       background: rgba(255, 255, 255, 0.16);
+    }
+
+    .capacity-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .capacity-card h3 {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .capacity-card p {
+      font-size: 13.3px;
+      color: var(--ink-secondary);
+      line-height: 1.7;
     }
 
     .phone-ltr {
@@ -1005,16 +1351,16 @@
       text-align: center;
       font-size: 12px;
       color: var(--ink-muted);
-      padding: 8px 0 4px;
+      padding: 12px 0 4px;
     }
 
-    /* نوار چسبان پایین صفحه مخصوص موبایل */
+    /* نوار چسبان پایین صفحه مخصوص موبایل (تلگرام + تماس) */
     .sticky-bar {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(255, 255, 255, 0.93);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-top: 1px solid var(--border);
@@ -1035,62 +1381,51 @@
       font-size: 13.5px;
     }
 
-    /* پنجره دریافت نمونه‌کار در صورت خالی بودن لینک */
-    .modal-backdrop {
+    /* بزرگ‌نمایی تصاویر داخل صفحه (لایت‌باکس بدون خروج از سایت) */
+    .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(13, 17, 15, 0.58);
-      backdrop-filter: blur(4px);
+      background: rgba(0, 27, 24, 0.9);
+      backdrop-filter: blur(6px);
       display: none;
-      align-items: flex-end;
+      align-items: center;
       justify-content: center;
-      z-index: 200;
-      padding: 16px;
+      z-index: 250;
+      padding: 18px;
     }
 
-    .modal-backdrop.open {
+    .lightbox.open {
       display: flex;
     }
 
-    .modal-sheet {
-      width: 100%;
-      max-width: 480px;
-      background: var(--surface);
-      border-radius: 20px;
-      padding: 22px 20px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
-      animation: slideUp 0.22s ease-out;
+    .lightbox img {
+      max-width: 100%;
+      max-height: 85vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
     }
 
-    @keyframes slideUp {
-      from { transform: translateY(24px); opacity: 0; }
-      to { transform: translateY(0); opacity: 1; }
-    }
-
-    .modal-sheet h3 {
-      font-size: 16px;
-      font-weight: 800;
-      margin-bottom: 8px;
-      color: var(--ink);
-    }
-
-    .modal-sheet p {
-      font-size: 13.5px;
-      color: var(--ink-secondary);
-      margin-bottom: 18px;
-    }
-
-    .modal-actions {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 8px;
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     @media (max-width: 400px) {
-      .hero h1 { font-size: 24px; }
+      .hero h1 { font-size: 23px; }
       .hero-actions { grid-template-columns: 1fr; }
-      .metric-value { font-size: 16px; }
-      .pillars-mini { gap: 6px; }
+      .metric-value { font-size: 15.5px; }
+      .main-tab-btn { font-size: 12px; padding: 9px 4px; }
+      .subtab-btn { font-size: 11.2px; }
     }
   </style>
 </head>
@@ -1101,7 +1436,7 @@
     <div class="topbar">
       <div class="status-pill">
         <span class="status-dot"></span>
-        <span>پورتفولیوی منتخب</span>
+        <span>پورتفولیوی تعاملی</span>
       </div>
       <button type="button" class="save-contact-mini" id="saveContactBtn">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
@@ -1110,17 +1445,17 @@
     </div>
 
     <!-- بخش معرفی -->
-    <section class="hero reveal visible">
+    <section class="hero">
       <span class="hero-tag">توسعه بازار و سیستم جذب مشتری</span>
       <h1>مهران سجادیان</h1>
       <p class="hero-role">استراتژیست توسعه بازار و جذب مشتری</p>
       <p class="hero-desc">
-        به کسب‌وکارهای صنعتی و تجاری کمک می‌کنم مزیت‌های تخصصی خود را به زبان قابل درک و اقتصادی برای خریدار ترجمه کنند، با استراتژی هدفمند اعتماد بسازند و مسیر جذب مخاطب را به سرنخ‌های واقعی و فروش قابل اندازه‌گیری متصل کنند.
+        به کسب‌وکارهای صنعتی و تجاری کمک می‌کنم گلوگاه‌های واقعی مسیر فروش خود را شناسایی کنند، مزیت‌های تخصصی را به زبان قابل درک و اقتصادی برای خریدار ترجمه کنند و حضور دیجیتال را به سرنخ‌های جدی و فروش قابل اندازه‌گیری متصل کنند.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A7%D8%B2%20%D8%B7%D8%B1%DB%8C%D9%82%20%DA%A9%D8%A7%D8%B1%D8%AA%20%D9%88%DB%8C%D8%B2%DB%8C%D8%AA%20%D9%88%20%D9%BE%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%DB%8C%D9%88%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-          پیام در واتساپ
+        <a class="btn btn-green js-telegram-link" href="https://t.me/+989154943498" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          پیام در تلگرام
         </a>
         <a class="btn btn-dark" href="tel:+989154943498">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -1130,7 +1465,7 @@
     </section>
 
     <!-- نوار دستاوردها با شمارنده متحرک -->
-    <section class="metrics-strip reveal visible" aria-label="خلاصه دستاوردها">
+    <section class="metrics-strip" aria-label="خلاصه دستاوردها">
       <div class="metric-box">
         <div class="metric-value accent" data-counter="200" data-suffix="٪+">۲۰۰٪+</div>
         <div class="metric-label">رشد فروش در ماه نخست</div>
@@ -1145,311 +1480,613 @@
       </div>
     </section>
 
-    <!-- بخش مطالعات موردی -->
-    <div class="section-head reveal">
-      <h2 class="section-title">پرونده‌های منتخب همکاری</h2>
-      <span class="section-sub">۴ تجربه اجرایی</span>
+    <!-- نوار تب‌های اصلی تعاملی -->
+    <div class="main-tabs-wrap">
+      <div class="main-tabs" role="tablist" aria-label="بخش‌های پورتفولیو">
+        <button type="button" class="main-tab-btn active" role="tab" aria-selected="true" data-main-tab="cases">
+          پرونده‌ها
+        </button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="process">
+          فرایند و خدمات
+        </button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="contact">
+          شروع همکاری
+        </button>
+      </div>
     </div>
 
-    <section class="cases-list">
+    <!-- ======================================================
+         تب اصلی ۱: پرونده‌های منتخب (همه جزئیات داخل همین صفحه)
+    ====================================================== -->
+    <div class="main-tab-panel active" id="panel-cases" role="tabpanel">
+      <div class="section-head">
+        <h2 class="section-title">پرونده‌های منتخب همکاری</h2>
+        <span class="section-sub">روی تب‌های هر کارت بزنید</span>
+      </div>
 
-      <!-- پرونده ۱: توان ماشین پویا -->
-      <article class="case-card featured reveal">
-        <div class="case-top">
-          <div class="case-meta">
-            <span class="case-category">صنعت ماشین‌سازی و خطوط تولید</span>
-            <h3 class="case-title">توان ماشین پویا</h3>
+      <!-- فیلتر سریع دسته‌بندی پروژه‌ها -->
+      <div class="filter-pills" aria-label="فیلتر پروژه‌ها">
+        <button type="button" class="filter-pill active" data-filter="all">همه پرونده‌ها (۴)</button>
+        <button type="button" class="filter-pill" data-filter="b2b">صنعتی و تجاری</button>
+        <button type="button" class="filter-pill" data-filter="sales">رشد فروش</button>
+        <button type="button" class="filter-pill" data-filter="media">رسانه و آموزش</button>
+      </div>
+
+      <section class="cases-list">
+
+        <!-- پرونده ۱: توان ماشین پویا -->
+        <article class="case-card featured" data-category="b2b sales">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-category">صنعت ماشین‌سازی و خطوط تولید</span>
+              <h3 class="case-title">توان ماشین پویا</h3>
+            </div>
+            <span class="case-badge">جذب خریداران جدی در نمایشگاه</span>
           </div>
-          <span class="case-badge">جذب خریداران جدی در نمایشگاه</span>
-        </div>
 
-        <!-- ویجت تصویری بازخورد و نتیجه میدانی نمایشگاه (قابل ویرایش با متن دقیق یا جایگزینی با اسکرین‌شات واقعی) -->
-        <div class="proof-chat-box">
-          <div class="proof-chat-header">
-            <div class="proof-sender">
-              <div class="proof-avatar" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <div class="card-subtabs" role="tablist">
+            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+          </div>
+
+          <!-- زیرتب ۱: نتیجه و نمایه -->
+          <div class="subtab-panel active" data-subpanel="overview">
+            <div class="proof-chat-box">
+              <div class="proof-chat-header">
+                <div class="proof-sender">
+                  <div class="proof-avatar" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </div>
+                  <div class="proof-sender-info">
+                    <span class="proof-sender-name">بازخورد مدیریت مجموعه</span>
+                    <span class="proof-sender-sub">گزارش میدانی پس از نمایشگاه چمران</span>
+                  </div>
+                </div>
+                <span class="proof-verified">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  نتیجه واقعی
+                </span>
               </div>
-              <div class="proof-sender-info">
-                <span class="proof-sender-name">بازخورد مدیریت مجموعه</span>
-                <span class="proof-sender-sub">گزارش میدانی پس از نمایشگاه چمران</span>
+
+              <div class="chat-bubble">
+                <p>
+                  «خروجی محتواها و تبلیغات این دوره دقیقاً به هدف خورد؛ چند گروه خریدار جدی که از طریق اینستاگرام با دستگاه‌ها و توضیحات شما آشنا شده بودند، مستقیم برای مذاکره به غرفه مراجعه کردند.»
+                </p>
+                <div class="chat-meta">
+                  <span>تأیید اثربخشی کمپین نمایشگاهی</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8BE4D7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 6 7 17 2 12"></polyline><polyline points="22 10 13 19 11 17"></polyline></svg>
+                </div>
+              </div>
+
+              <div class="funnel-flow">
+                <span class="funnel-step">محتوای فنی-اقتصادی</span>
+                <span class="funnel-step">غربالگری خریدار</span>
+                <span class="funnel-step highlight">مراجعه جدی به غرفه</span>
               </div>
             </div>
-            <span class="proof-verified">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              نتیجه واقعی
-            </span>
-          </div>
 
-          <div class="chat-bubble">
-            <p>
-              «خروجی محتواها و تبلیغات این دوره دقیقاً به هدف خورد؛ چند گروه خریدار جدی که از طریق اینستاگرام با دستگاه‌ها و توضیحات شما آشنا شده بودند، مستقیم برای مذاکره به غرفه مراجعه کردند.»
+            <p class="case-body">
+              در بازار ماشین‌آلات صنعتی چندمیلیاردی با چرخه فروش طولانی، تولید محتوای تخصصی در اینستاگرام، ترجمه مزیت‌های فنی به زبان اقتصادی و طراحی قیف غربالگری مخاطب اجرا شد تا خریداران واقعی مستقیم وارد مذاکره شوند.
             </p>
-            <div class="chat-meta">
-              <span>تأیید اثربخشی کمپین نمایشگاهی</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7CE3B0" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 6 7 17 2 12"></polyline><polyline points="22 10 13 19 11 17"></polyline></svg>
+            <div class="case-tags">
+              <span class="tag">استراتژی جذب لید صنعتی</span>
+              <span class="tag">تولید محتوای اینستاگرام</span>
+              <span class="tag">پروپوزال توجیه اقتصادی</span>
             </div>
           </div>
 
-          <div class="funnel-flow">
-            <span class="funnel-step">محتوای فنی-اقتصادی</span>
-            <span class="funnel-step">غربالگری خریدار</span>
-            <span class="funnel-step highlight">مراجعه جدی به غرفه</span>
-          </div>
-        </div>
-
-        <!-- در صورت تمایل به قرار دادن عکس دستگاه یا اسکرین‌شات محوشده، خط زیر را از حالت کامنت خارج کنید -->
-        <!-- <img src="tavan.jpg" alt="توان ماشین پویا" class="case-media" loading="lazy"> -->
-
-        <p class="case-body">
-          در بازار ماشین‌آلات صنعتی چندمیلیاردی با چرخه فروش طولانی، تولید محتوای تخصصی در اینستاگرام، ترجمه مزیت‌های فنی به زبان اقتصادی و پروپوزال‌های توجیه درآمدی، و طراحی قیف غربالگری مخاطب اجرا شد. خروجی عملی این سیستم، ایجاد اعتماد در سطح مدیران صنعتی و دریافت ورودی معنادار سرنخ بود.
-        </p>
-        <div class="case-tags">
-          <span class="tag">استراتژی جذب لید صنعتی</span>
-          <span class="tag">تولید محتوای اینستاگرام</span>
-          <span class="tag">پروپوزال توجیه اقتصادی</span>
-        </div>
-        <div class="case-footer">
-          <a href="#" class="case-link" data-project="tavan_machine" data-title="توان ماشین پویا">
-            <span>مشاهده نمونه‌کارهای این پروژه</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-          </a>
-          <span class="case-link-note">نمونه‌کار و مستندات</span>
-        </div>
-      </article>
-
-      <!-- پرونده ۲: لیلی بختیاری -->
-      <article class="case-card reveal">
-        <div class="case-top">
-          <div class="case-meta">
-            <span class="case-category">روانشناسی و خدمات تخصصی</span>
-            <h3 class="case-title">لیلی بختیاری</h3>
-          </div>
-          <span class="case-badge">۲۰۰٪ رشد فروش در ماه اول</span>
-        </div>
-
-        <!-- ویجت نمودار رشد متحرک فروش -->
-        <div class="growth-widget" id="growthChart">
-          <div class="growth-head">
-            <span class="growth-title">مقایسه روند فروش پیش و پس از یک ماه اجرا</span>
-            <span class="growth-pill">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-              ۳ برابر فروش
-            </span>
-          </div>
-
-          <div class="bar-row">
-            <div class="bar-labels">
-              <span class="bar-name">پیش از شروع همکاری (محتوای محدود)</span>
-              <span class="bar-val">سطح پایه</span>
-            </div>
-            <div class="bar-track">
-              <div class="bar-fill before"></div>
-            </div>
-          </div>
-
-          <div class="bar-row">
-            <div class="bar-labels">
-              <span class="bar-name">پایان ماه اول اجرای منسجم</span>
-              <span class="bar-val after">۲۰۰٪+ افزایش فروش</span>
-            </div>
-            <div class="bar-track">
-              <div class="bar-fill after"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- <img src="leili.jpg" alt="لیلی بختیاری" class="case-media" loading="lazy"> -->
-
-        <p class="case-body">
-          این مجموعه پیش از شروع همکاری، صفحه اینستاگرام و تعدادی دنبال‌کننده داشت اما به دلیل انتشار بسیار محدود و نبود مسیر فروش منظم، درآمد آن بسیار پایین بود. با ورود من، طراحی تقویم محتوایی هدفمند و یک ماه اجرای منسجم و پرقدرت، ظرفیت نهفته صفحه فعال شد و فروش مجموعه در همان ماه نخست ۲۰۰ درصد افزایش یافت.
-        </p>
-        <div class="case-tags">
-          <span class="tag">فعال‌سازی پتانسیل فروش</span>
-          <span class="tag">تولید محتوای مستمر</span>
-          <span class="tag">تبدیل مخاطب به مشتری</span>
-        </div>
-        <div class="case-footer">
-          <a href="#" class="case-link" data-project="leili_bakhtiari" data-title="لیلی بختیاری">
-            <span>مشاهده نمونه‌کارهای این پروژه</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-          </a>
-          <span class="case-link-note">گزارش و نمونه‌کار</span>
-        </div>
-      </article>
-
-      <!-- پرونده ۳: تی‌آرکی -->
-      <article class="case-card reveal">
-        <div class="case-top">
-          <div class="case-meta">
-            <span class="case-category">خانه هوشمند</span>
-            <h3 class="case-title">مجموعه تی‌آرکی (سروش سجادیان)</h3>
-          </div>
-          <span class="case-badge">محتوا و یکپارچه‌سازی برند</span>
-        </div>
-
-        <!-- ویجت سه محور یکپارچه‌سازی برند -->
-        <div class="pillars-mini">
-          <div class="pillar-chip">
-            <div class="pillar-icon">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
-            </div>
-            <span>محتوای تجاری</span>
-          </div>
-          <div class="pillar-chip">
-            <div class="pillar-icon">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-            </div>
-            <span>اسناد سازمانی</span>
-          </div>
-          <div class="pillar-chip">
-            <div class="pillar-icon">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            </div>
-            <span>هویت ارتباطی</span>
-          </div>
-        </div>
-
-        <!-- <img src="trk.jpg" alt="مجموعه تی‌آرکی" class="case-media" loading="lazy"> -->
-
-        <p class="case-body">
-          در کنار تولید محتوای تبلیغاتی برای معرفی خدمات و راهکارهای خانه هوشمند، روی سامان‌دهی و یکپارچه‌سازی لحن ارتباطی، مکاتبات رسمی و اسناد تجاری درون‌سازمانی همکاری شد تا برند در تمام نقاط تماس با مشتریان و شرکای کاری، تصویری منسجم و حرفه‌ای نمایش دهد.
-        </p>
-        <div class="case-tags">
-          <span class="tag">تولید محتوای تجاری</span>
-          <span class="tag">یکپارچه‌سازی اسناد سازمانی</span>
-          <span class="tag">هویت ارتباطی برند</span>
-        </div>
-        <div class="case-footer">
-          <a href="#" class="case-link" data-project="trk" data-title="مجموعه تی‌آرکی">
-            <span>مشاهده نمونه‌کارهای این پروژه</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-          </a>
-          <span class="case-link-note">محتوا و اسناد</span>
-        </div>
-      </article>
-
-      <!-- پرونده ۴: بهار صالح‌نیا -->
-      <article class="case-card reveal">
-        <div class="case-top">
-          <div class="case-meta">
-            <span class="case-category">تولید محتوای آموزشی و رسانه‌ای</span>
-            <h3 class="case-title">بهار صالح‌نیا</h3>
-          </div>
-          <span class="case-badge">۳+ میلیون بازدید ویدیو</span>
-        </div>
-
-        <!-- ویجت پیش‌نمایش پست و آمار ویدیوی پربازدید -->
-        <div class="reel-card">
-          <a href="#" class="reel-preview case-link" data-project="bahar_salehnia" data-title="بهار صالح‌نیا">
-            <!-- هر زمان عکس کاور پست را پیدا کردید و با نام bahar.jpg آپلود کردید، خط زیر را از حالت کامنت خارج کنید -->
-            <!-- <img src="bahar.jpg" alt="کاور ویدیوی بهار صالح‌نیا" class="reel-cover-img" loading="lazy"> -->
-
-            <div class="reel-top-row">
-              <span class="reel-pill">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
-                ریلز و ویدیوی آموزشی
-              </span>
-              <span class="reel-pill">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7CE3B0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-                ۳+ میلیون بازدید
-              </span>
-            </div>
-
-            <div class="reel-center">
-              <div class="play-btn-circle" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+          <!-- زیرتب ۲: چالش تا اجرا -->
+          <div class="subtab-panel" data-subpanel="story">
+            <div class="story-steps">
+              <div class="story-step">
+                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                <p>فروش دستگاه‌های چندمیلیاردی با چرخه تصمیم‌گیری طولانی و نیاز به ایجاد اعتماد عمیق در ذهن خریدار صنعتی و سرمایه‌گذار غیرفنی.</p>
               </div>
-              <span class="reel-caption">ویدیوی شاخص آموزشی • ایده‌پردازی و تولید</span>
-            </div>
-
-            <div class="reel-bottom-row">
-              <span>صفحه بهار صالح‌نیا</span>
-              <span>برای مشاهده لینک کلیک کنید</span>
-            </div>
-          </a>
-
-          <div class="reel-stats-bar">
-            <div class="reel-stat">
-              <span class="reel-stat-val green">۳+ میلیون</span>
-              <span class="reel-stat-lbl">بازدید ارگانیک</span>
-            </div>
-            <div class="reel-stat">
-              <span class="reel-stat-val">سری ویدیو</span>
-              <span class="reel-stat-lbl">محتوای آموزشی</span>
-            </div>
-            <div class="reel-stat">
-              <span class="reel-stat-val">ایده تا اجرا</span>
-              <span class="reel-stat-lbl">ساختار و تولید</span>
+              <div class="story-step">
+                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                <p>تولید محتوای تخصصی و تحلیلی در اینستاگرام، تدوین پروپوزال توجیه اقتصادی و درآمدی برای دستگاه‌ها، و طراحی قیف غربالگری برای تفکیک کنجکاوان از خریداران جدی.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۳. خروجی ملموس</span>
+                <p>دریافت ورودی معنادار سرنخ، شناخت برند و چهره راوی پیش از مراجعه، و حضور مستقیم خریداران هدفمند در غرفه نمایشگاه چمران.</p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <p class="case-body">
-          همکاری مستمر در ایده‌پردازی، طراحی ساختار روایت و تولید مجموعه‌ای از ویدیوهای آموزشی؛ یکی از خروجی‌های شاخص این همکاری بیش از ۳ میلیون بازدید ثبت کرد که بیانگر تسلط بر استاندارد بصری، ریتم آموزشی و حفظ توجه مخاطب در مقیاس گسترده است.
-        </p>
-        <div class="case-tags">
-          <span class="tag">ایده‌پردازی محتوایی</span>
-          <span class="tag">تولید ویدیوهای آموزشی</span>
-          <span class="tag">استاندارد تولید رسانه‌ای</span>
-        </div>
-        <div class="case-footer">
-          <a href="#" class="case-link" data-project="bahar_salehnia" data-title="بهار صالح‌نیا">
-            <span>مشاهده ویدیو و نمونه‌کار</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-          </a>
-          <span class="case-link-note">ویدیوی منتخب</span>
-        </div>
-      </article>
-    </section>
+          <!-- زیرتب ۳: مستندات و محتوا (داخل همین صفحه، بدون خروج) -->
+          <div class="subtab-panel" data-subpanel="assets">
+            <div class="deliverables-box">
+              <ul class="deliverable-list">
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>نقشه راه سه‌فازی بازاریابی صنعتی و برنامه‌ریزی کمپین نمایشگاهی</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>سند و پروپوزال توجیه اقتصادی و برآورد درآمدی خطوط تولید</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>تولید محتوای ویدیویی اینستاگرام و ساختار غربالگری سرنخ‌ها</span>
+                </li>
+              </ul>
 
-    <!-- محورهای همکاری -->
-    <div class="section-head reveal">
-      <h2 class="section-title">دامنه همکاری و خدمات</h2>
-      <span class="section-sub">از استراتژی تا اجرا</span>
+              <!-- هر زمان عکس‌ها یا ویدیوی کوتاه این پروژه را آپلود کردید، این بخش را از حالت کامنت خارج کنید تا همین‌جا نمایش داده شود -->
+              <!--
+              <div class="media-grid">
+                <img src="tavan-1.jpg" alt="نمای خط تولید توان ماشین" class="media-thumb js-zoomable" loading="lazy">
+                <img src="tavan-2.jpg" alt="مستندات کمپین نمایشگاهی" class="media-thumb js-zoomable" loading="lazy">
+              </div>
+              -->
+              <div class="inline-proof-note">
+                بخش گالری تصویری و ویدیوی منتخب این پروژه آماده درج مستقیم در همین کادر است.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- پرونده ۲: لیلی بختیاری -->
+        <article class="case-card" data-category="sales">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-category">روانشناسی و خدمات تخصصی</span>
+              <h3 class="case-title">لیلی بختیاری</h3>
+            </div>
+            <span class="case-badge">۲۰۰٪ رشد فروش در ماه اول</span>
+          </div>
+
+          <div class="card-subtabs" role="tablist">
+            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+          </div>
+
+          <div class="subtab-panel active" data-subpanel="overview">
+            <div class="growth-widget" id="growthChart">
+              <div class="growth-head">
+                <span class="growth-title">مقایسه روند فروش پیش و پس از یک ماه اجرا</span>
+                <span class="growth-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                  ۳ برابر فروش
+                </span>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-labels">
+                  <span class="bar-name">پیش از شروع همکاری (محتوای محدود)</span>
+                  <span class="bar-val">سطح پایه</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill before"></div>
+                </div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-labels">
+                  <span class="bar-name">پایان ماه اول اجرای منسجم</span>
+                  <span class="bar-val after">۲۰۰٪+ افزایش فروش</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill after"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="case-body">
+              این مجموعه پیش از شروع همکاری، صفحه اینستاگرام و تعدادی دنبال‌کننده داشت اما به دلیل انتشار بسیار محدود و نبود مسیر فروش منظم، درآمد آن بسیار پایین بود. با یک ماه اجرای منسجم و پرقدرت، ظرفیت نهفته صفحه فعال شد و فروش ۲۰۰ درصد رشد کرد.
+            </p>
+            <div class="case-tags">
+              <span class="tag">فعال‌سازی پتانسیل فروش</span>
+              <span class="tag">تولید محتوای مستمر</span>
+              <span class="tag">تبدیل مخاطب به مشتری</span>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="story">
+            <div class="story-steps">
+              <div class="story-step">
+                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                <p>وجود پایه مخاطب در اینستاگرام اما انتشار بسیار محدود، نبود برنامه فروش مشخص و درآمد پایین نسبت به پتانسیل واقعی برند.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                <p>بازطراحی ساختار محتوا، تدوین تقویم اجرایی پرقدرت و هدایت دقیق مخاطبان موجود به مسیر خرید و دریافت خدمات.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۳. خروجی ملموس</span>
+                <p>رشد ۲۰۰ درصدی فروش (سه‌برابر شدن درآمد ماهانه) در پایان همان ماه نخست همکاری.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="assets">
+            <div class="deliverables-box">
+              <ul class="deliverable-list">
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>تحلیل گلوگاه تبدیل فالوورهای موجود به مشتری واقعی</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>اجرای فشرده یک‌ماهه محتوایی با محوریت اعتمادسازی و فروش</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>ثبت رشد ۲۰۰ درصدی فروش نسبت به دوره پیش از همکاری</span>
+                </li>
+              </ul>
+
+              <!--
+              <div class="media-grid">
+                <img src="leili-1.jpg" alt="گزارش رشد فروش" class="media-thumb js-zoomable" loading="lazy">
+                <img src="leili-2.jpg" alt="نمونه محتوای اجراشده" class="media-thumb js-zoomable" loading="lazy">
+              </div>
+              -->
+              <div class="inline-proof-note">
+                جایگاه آماده درج تصاویر و اسکرین‌شات‌های مستند رشد فروش در همین صفحه.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- پرونده ۳: تی‌آرکی -->
+        <article class="case-card" data-category="b2b">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-category">خانه هوشمند</span>
+              <h3 class="case-title">مجموعه تی‌آرکی (سروش سجادیان)</h3>
+            </div>
+            <span class="case-badge">محتوا و یکپارچه‌سازی برند</span>
+          </div>
+
+          <div class="card-subtabs" role="tablist">
+            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+          </div>
+
+          <div class="subtab-panel active" data-subpanel="overview">
+            <div class="pillars-mini">
+              <div class="pillar-chip">
+                <div class="pillar-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                </div>
+                <span>محتوای تجاری</span>
+              </div>
+              <div class="pillar-chip">
+                <div class="pillar-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                </div>
+                <span>اسناد سازمانی</span>
+              </div>
+              <div class="pillar-chip">
+                <div class="pillar-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <span>هویت ارتباطی</span>
+              </div>
+            </div>
+
+            <p class="case-body">
+              در کنار تولید محتوای تبلیغاتی برای معرفی راهکارهای خانه هوشمند، روی سامان‌دهی لحن ارتباطی، مکاتبات رسمی و اسناد تجاری درون‌سازمانی همکاری شد تا برند در تمام نقاط تماس با مشتریان، چهره‌ای منسجم و حرفه‌ای داشته باشد.
+            </p>
+            <div class="case-tags">
+              <span class="tag">تولید محتوای تجاری</span>
+              <span class="tag">یکپارچه‌سازی اسناد سازمانی</span>
+              <span class="tag">هویت ارتباطی برند</span>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="story">
+            <div class="story-steps">
+              <div class="story-step">
+                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                <p>نیاز به معرفی حرفه‌ای محصولات فنی خانه هوشمند در فضای دیجیتال، هم‌زمان با سامان‌دهی ظاهر و لحن ارتباطات درون‌سازمانی و اداری.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                <p>تولید محتوای معرفی راهکارها در کنار استانداردسازی نامه‌ها، مکاتبات تجاری و اقلام ارتباطی مورد استفاده تیم.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۳. خروجی ملموس</span>
+                <p>شکل‌گیری تصویر یکدست و معتبر از برند در هر دو لایه بازاریابی بیرونی و تعاملات تجاری روزمره.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="assets">
+            <div class="deliverables-box">
+              <ul class="deliverable-list">
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>تولید محتوای معرفی خدمات و تجهیزات خانه هوشمند</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>یکپارچه‌سازی ساختار مکاتبات رسمی و اسناد درون‌سازمانی</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>پشتیبانی اجرایی و بصری در نقاط تماس تجاری برند</span>
+                </li>
+              </ul>
+
+              <!--
+              <div class="media-grid">
+                <img src="trk-1.jpg" alt="نمونه محتوای تی‌آرکی" class="media-thumb js-zoomable" loading="lazy">
+                <img src="trk-2.jpg" alt="اسناد یکپارچه‌سازی‌شده" class="media-thumb js-zoomable" loading="lazy">
+              </div>
+              -->
+              <div class="inline-proof-note">
+                جایگاه آماده درج نمونه‌های بصری و محتوایی پروژه تی‌آرکی در همین صفحه.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- پرونده ۴: بهار صالح‌نیا -->
+        <article class="case-card" data-category="media">
+          <div class="case-top">
+            <div class="case-meta">
+              <span class="case-category">تولید محتوای آموزشی و رسانه‌ای</span>
+              <h3 class="case-title">بهار صالح‌نیا</h3>
+            </div>
+            <span class="case-badge">۳+ میلیون بازدید ویدیو</span>
+          </div>
+
+          <div class="card-subtabs" role="tablist">
+            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+          </div>
+
+          <div class="subtab-panel active" data-subpanel="overview">
+            <div class="reel-card">
+              <!-- کلیک روی قاب ویدیو کاربر را بیرون نمی‌برد؛ مستقیم تب مستندات و محتوای همین کارت را باز می‌کند -->
+              <button type="button" class="reel-preview js-open-card-assets">
+                <!-- هر زمان عکس کاور پست را با نام bahar.jpg آپلود کردید، خط زیر را فعال کنید -->
+                <!-- <img src="bahar.jpg" alt="کاور ویدیوی بهار صالح‌نیا" class="reel-cover-img" loading="lazy"> -->
+
+                <div class="reel-top-row">
+                  <span class="reel-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
+                    ویدیوی آموزشی شاخص
+                  </span>
+                  <span class="reel-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8BE4D7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    ۳+ میلیون بازدید
+                  </span>
+                </div>
+
+                <div class="reel-center">
+                  <div class="play-btn-circle" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                  </div>
+                  <span class="reel-caption">ایده‌پردازی، ساختار روایت و تولید ویدیوهای آموزشی</span>
+                </div>
+
+                <div class="reel-bottom-row">
+                  <span>صفحه بهار صالح‌نیا</span>
+                  <span>مشاهده جزئیات در همین صفحه</span>
+                </div>
+              </button>
+
+              <div class="reel-stats-bar">
+                <div class="reel-stat">
+                  <span class="reel-stat-val green">۳+ میلیون</span>
+                  <span class="reel-stat-lbl">بازدید ارگانیک</span>
+                </div>
+                <div class="reel-stat">
+                  <span class="reel-stat-val">سری ویدیو</span>
+                  <span class="reel-stat-lbl">محتوای آموزشی</span>
+                </div>
+                <div class="reel-stat">
+                  <span class="reel-stat-val">ایده تا اجرا</span>
+                  <span class="reel-stat-lbl">ساختار و تولید</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="case-body">
+              همکاری مستمر در ایده‌پردازی، طراحی ساختار روایت و تولید مجموعه‌ای از ویدیوهای آموزشی؛ یکی از خروجی‌های شاخص این همکاری بیش از ۳ میلیون بازدید ثبت کرد که بیانگر تسلط بر کیفیت بصری و حفظ توجه مخاطب در مقیاس گسترده است.
+            </p>
+            <div class="case-tags">
+              <span class="tag">ایده‌پردازی محتوایی</span>
+              <span class="tag">تولید ویدیوهای آموزشی</span>
+              <span class="tag">استاندارد تولید رسانه‌ای</span>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="story">
+            <div class="story-steps">
+              <div class="story-step">
+                <span class="story-step-label">۱. نقش و محور همکاری</span>
+                <p>همکاری نزدیک در اتاق فکر ایده‌پردازی، تبدیل مفاهیم تخصصی به روایت‌های کوتاه آموزشی و اجرای کامل تولید ویدیو.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۲. استاندارد اجرا</span>
+                <p>طراحی قلاب شروع قوی، ریتم تدوین استاندارد و حفظ نرخ تماشای مخاطب از ثانیه اول تا پایان ویدیو.</p>
+              </div>
+              <div class="story-step">
+                <span class="story-step-label">۳. خروجی ملموس</span>
+                <p>تولید مجموعه ویدیوهای آموزشی پرمخاطب و ثبت بیش از ۳ میلیون بازدید واقعی در یکی از ویدیوهای شاخص.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="subtab-panel" data-subpanel="assets">
+            <div class="deliverables-box">
+              <ul class="deliverable-list">
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>همکاری در ایده‌پردازی و طراحی ساختار مجموعه‌ای از ویدیوهای آموزشی</span>
+                </li>
+                <li>
+                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>تولید و اجرای ویدیوی شاخص با بیش از ۳ میلیون بازدید ارگانیک</span>
+                </li>
+              </ul>
+
+              <!-- هر زمان ویدیوی کوتاه فشرده (MP4) یا عکس کاور را روی گیت‌هاب گذاشتید، یکی از خطوط زیر را فعال کنید تا مستقیم داخل همین صفحه پخش شود -->
+              <!--
+              <video class="media-video" controls playsinline preload="metadata" poster="bahar.jpg">
+                <source src="bahar-preview.mp4" type="video/mp4">
+              </video>
+              -->
+              <div class="inline-proof-note">
+                پخش‌کننده ویدیوی درون‌صفحه‌ای و کاور پست آماده فعال‌سازی مستقیم در همین کادر است.
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <button type="button" class="next-tab-cta js-switch-main-tab" data-target="process">
+        <span>مشاهده فرایند کار، خدمات و تفاوت مدل ما</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
     </div>
 
-    <section class="services-list reveal">
-      <div class="service-item">
-        <div class="service-num">۰۱</div>
-        <div class="service-content">
-          <h3>ممیزی و طراحی نقشه راه جذب مشتری</h3>
-          <p>بررسی دقیق وضعیت فعلی، شناسایی نقاط از دست رفتن مخاطب و تدوین برنامه اجرایی متناسب با مدل فروش مجموعه شما.</p>
-        </div>
+    <!-- ======================================================
+         تب اصلی ۲: فرایند کار، خدمات و سؤالات پرتکرار
+    ====================================================== -->
+    <div class="main-tab-panel" id="panel-process" role="tabpanel">
+      <div class="section-head">
+        <h2 class="section-title">روش کار و دامنه خدمات</h2>
+        <span class="section-sub">ساده، سریع و هدف‌محور</span>
       </div>
 
-      <div class="service-item">
-        <div class="service-num">۰۲</div>
-        <div class="service-content">
-          <h3>تولید محتوای استراتژیک و یکپارچه‌سازی اسناد</h3>
-          <p>تبدیل مزیت‌های فنی و تخصصی به ویدیوهای تحلیلی و محتوای هدفمند، در کنار یکدست‌سازی پروپوزال‌ها و ارتباطات تجاری برند.</p>
+      <section class="services-list">
+        <div class="service-item">
+          <div class="service-num">۰۱</div>
+          <div class="service-content">
+            <h3>عیب‌یابی سریع و آنالیز مسیر مشتری</h3>
+            <p>بدون جلسات پیچیده و طولانی، سیستم فعلی فروش و جذب مخاطب شما را بررسی می‌کنیم تا دقیقاً مشخص شود در کدام نقطه خریدار واقعی از دست می‌رود.</p>
+          </div>
         </div>
+
+        <div class="service-item">
+          <div class="service-num">۰۲</div>
+          <div class="service-content">
+            <h3>ارائه راهکار متناسب با مدل کسب‌وکار</h3>
+            <p>بر اساس شناخت محصول و مخاطب شما، بهترین مسیر توسعه بازار پیشنهاد می‌شود؛ چه اصلاح ساختار محتوا و اسناد تجاری باشد و چه انتخاب ابزار بازاریابی دیگر.</p>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-num">۰۳</div>
+          <div class="service-content">
+            <h3>تولید محتوای هدفمند با نظارت مستقیم</h3>
+            <p>در صورت نیاز به تولید محتوا، تمام مراحل از ایده‌پردازی و فیلم‌برداری تا تدوین، انتشار و طراحی قیف غربالگری سرنخ با نظارت مستقیم تیم ما اجرا می‌شود.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-head">
+        <h2 class="section-title">سؤالات پرتکرار مدیران</h2>
+        <span class="section-sub">برای پاسخ لمس کنید</span>
       </div>
 
-      <div class="service-item">
-        <div class="service-num">۰۳</div>
-        <div class="service-content">
-          <h3>معماری قیف و غربالگری خریداران جدی</h3>
-          <p>تفکیک مخاطبان کنجکاو از خریداران واقعی تا واحد فروش زمان خود را صرف مذاکره با سرنخ‌های آماده و هدفمند کند.</p>
+      <section class="accordion-list">
+        <div class="acc-item open">
+          <button type="button" class="acc-trigger" aria-expanded="true">
+            <span>تفاوت این مدل با تیم‌های معمولی تولید محتوا چیست؟</span>
+            <span class="acc-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              ما پکیج ثابت و یکسان به همه کسب‌وکارها نمی‌فروشیم. نقطه شروع ما تحلیل گلوگاه فروش و درک اقتصاد محصول شماست؛ محتوا فقط زمانی ساخته می‌شود که دقیقاً در خدمت جذب خریدار واقعی و کوتاه کردن مسیر تصمیم‌گیری او باشد.
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- دعوت به اقدام پایانی -->
-    <section class="cta-box reveal">
-      <h2>درخواست ممیزی کوتاه سیستم جذب مشتری</h2>
-      <p>
-        اگر می‌خواهید بدانید در مسیر محتوا، تبلیغات و جذب مشتری مجموعه شما دقیقاً کجا فرصت فروش از دست می‌رود، برای یک گفت‌وگوی کوتاه در واتساپ پیام دهید یا تماس بگیرید.
-      </p>
-      <div class="cta-buttons">
-        <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D9%85%D9%85%DB%8C%D8%B2%DB%8C%20%DA%A9%D9%88%D8%AA%D8%A7%D9%87%20%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%20%D8%AC%D8%B0%D8%A8%20%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
-          ارسال پیام در واتساپ
-        </a>
-        <a class="btn btn-outline" href="tel:+989154943498">
-          تماس مستقیم: <span class="phone-ltr">0915 494 3498</span>
-        </a>
-      </div>
-    </section>
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>اگر خودمان ادمین یا تیم تبلیغاتی داشته باشیم چطور؟</span>
+            <span class="acc-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              بسیار عالی است. در این حالت یک لایه بالاتر از اجرای روزمره قرار می‌گیریم؛ مسیر فعلی را عیب‌یابی می‌کنیم، شکاف بین محتوای تولیدشده و دغدغه خریداران واقعی را می‌بندیم و در صورت نیاز بخش محتوای استراتژیک را به تیم شما متصل می‌کنیم.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>آیا همیشه پیشنهاد نهایی شما تولید محتوا در اینستاگرام است؟</span>
+            <span class="acc-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              خیر. اگر پس از بررسی مشخص شود که برای نوع محصول یا بازار شما ابزار بازاریابی دیگری بازدهی بالاتری دارد، صریح و بی‌تعارف همان مسیر را پیشنهاد می‌دهیم تا هزینه تبلیغاتی شما هدر نرود.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button type="button" class="acc-trigger" aria-expanded="false">
+            <span>همکاری با تیم شما معمولاً چگونه شروع می‌شود؟</span>
+            <span class="acc-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              با یک گفت‌وگوی کوتاه و بررسی اولیه وضعیت فعلی کسب‌وکار شما. پس از مشخص شدن گلوگاه اصلی و توافق روی هدف، نقشه اجرایی دقیق تعریف می‌شود.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <button type="button" class="next-tab-cta js-switch-main-tab" data-target="contact">
+        <span>هماهنگی گفت‌وگوی اولیه و راه‌های ارتباطی</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+    </div>
+
+    <!-- ======================================================
+         تب اصلی ۳: شروع همکاری و ارتباط مستقیم (تلگرام و تماس)
+    ====================================================== -->
+    <div class="main-tab-panel" id="panel-contact" role="tabpanel">
+      <section class="cta-box">
+        <h2>هماهنگی گفت‌وگوی کوتاه و بررسی اولیه</h2>
+        <p>
+          اگر می‌خواهید بدانید در مسیر جذب مشتری و فروش دیجیتال مجموعه شما دقیقاً کجا فرصت از دست می‌رود، در تلگرام پیام دهید یا مستقیم تماس بگیرید.
+        </p>
+        <div class="cta-buttons">
+          <a class="btn btn-green js-telegram-link" href="https://t.me/+989154943498" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            ارسال پیام در تلگرام
+          </a>
+          <a class="btn btn-outline" href="tel:+989154943498">
+            تماس مستقیم: <span class="phone-ltr">0915 494 3498</span>
+          </a>
+          <button type="button" class="btn btn-outline js-save-contact">
+            ذخیره شماره در مخاطبین گوشی
+          </button>
+        </div>
+      </section>
+
+      <section class="capacity-card">
+        <h3>تمرکز روی کیفیت، نه تعداد پروژه</h3>
+        <p>
+          به دلیل درگیری مستقیم در تحلیل کسب‌وکار، طراحی راهکار و نظارت دقیق بر کیفیت تولید و اجرا، ظرفیت پذیرش هم‌زمان ما به تعداد محدودی از کسب‌وکارهای هدفمند محدود است تا هر پروژه به نتیجه ملموس و قابل اندازه‌گیری برسد.
+        </p>
+      </section>
+
+      <button type="button" class="next-tab-cta js-switch-main-tab" data-target="cases">
+        <span>بازگشت به مشاهده پرونده‌های اجرایی</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
 
     <footer class="footer">
       مهران سجادیان &bull; <span class="phone-ltr">0915 494 3498</span>
@@ -1459,8 +2096,9 @@
   <!-- نوار ارتباط سریع ثابت در پایین صفحه -->
   <nav class="sticky-bar" aria-label="ارتباط سریع">
     <div class="sticky-inner">
-      <a class="btn btn-green" href="https://wa.me/989154943498?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A2%D9%82%D8%A7%DB%8C%20%D8%B3%D8%AC%D8%A7%D8%AF%DB%8C%D8%A7%D9%86%D8%8C%20%D8%A7%D8%B2%20%D8%B7%D8%B1%DB%8C%D9%82%20%D9%BE%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%DB%8C%D9%88%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">
-        پیام در واتساپ
+      <a class="btn btn-green js-telegram-link" href="https://t.me/+989154943498" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        پیام در تلگرام
       </a>
       <a class="btn btn-dark" href="tel:+989154943498">
         تماس مستقیم
@@ -1468,46 +2106,36 @@
     </div>
   </nav>
 
-  <!-- پنجره دریافت نمونه‌کار در صورت خالی بودن لینک -->
-  <div class="modal-backdrop" id="linkModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-sheet">
-      <h3 id="modalTitle">مشاهده نمونه‌کار پروژه</h3>
-      <p id="modalDesc">برای دریافت لینک مستقیم و فایل‌های منتخب این پروژه، کافی است یک پیام در واتساپ ارسال کنید.</p>
-      <div class="modal-actions">
-        <a id="modalWhatsappBtn" class="btn btn-green" href="#" target="_blank" rel="noopener">دریافت نمونه‌کار در واتساپ</a>
-        <button type="button" class="btn btn-outline" id="closeModalBtn">بستن</button>
-      </div>
-    </div>
+  <!-- بزرگ‌نمایی تصاویر داخل صفحه -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="نمایش بزرگ تصویر">
+    <button type="button" class="lightbox-close" id="lightboxClose">بستن ✕</button>
+    <img id="lightboxImg" src="" alt="پیش‌نمایش تصویر" />
   </div>
 
   <script>
     /* ============================================================
-       تنظیم لینک نمونه‌کارها (هر زمان آماده بود آدرس را داخل گیومه بگذارید)
-       مثال: bahar_salehnia: "https://instagram.com/reel/..."
-       اگر خالی بماند، کلیک روی دکمه یا پیش‌نمایش ویدیو کاربر را به واتساپ شما هدایت می‌کند.
+       تنظیم آدرس تلگرام:
+       اگر در تنظیمات حریم خصوصی تلگرام نمایش شماره را بسته‌اید،
+       آدرس زیر را با آیدی خودتان جایگزین کنید. مثال: "https://t.me/YourUsername"
     ============================================================ */
-    const PROJECT_LINKS = {
-      tavan_machine: "",    // لینک نمونه‌کار توان ماشین پویا
-      leili_bakhtiari: "",  // لینک نمونه‌کار لیلی بختیاری
-      trk: "",              // لینک نمونه‌کار مجموعه تی‌آرکی
-      bahar_salehnia: ""    // لینک پست یا ویدیوی بهار صالح‌نیا
-    };
+    const TELEGRAM_URL = "https://t.me/+989154943498";
 
-    const PHONE_INTL = "989154943498";
+    document.querySelectorAll(".js-telegram-link").forEach((el) => {
+      el.href = TELEGRAM_URL;
+    });
 
-    // تبدیل اعداد انگلیسی به فارسی برای شمارنده‌های زنده
+    // تبدیل اعداد به فارسی برای شمارنده‌های زنده
     function toPersianDigits(num) {
       const persian = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
       return String(num).replace(/\d/g, (d) => persian[d]);
     }
 
-    // انیمیشن شمارنده اعداد بالای صفحه
     function animateCounter(el) {
       const target = parseInt(el.dataset.counter, 10);
       const suffix = el.dataset.suffix || "";
       if (isNaN(target)) return;
 
-      const duration = 1100;
+      const duration = 1000;
       const startTime = performance.now();
 
       function update(now) {
@@ -1521,88 +2149,155 @@
           el.textContent = toPersianDigits(target) + suffix;
         }
       }
-
       requestAnimationFrame(update);
     }
 
-    // فعال‌سازی انیمیشن‌ها هنگام ورود به صفحه نمایش
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // مدیریت تب‌های اصلی صفحه
+    const mainTabBtns = document.querySelectorAll(".main-tab-btn");
+    const mainTabPanels = document.querySelectorAll(".main-tab-panel");
 
-    if (!prefersReduced && "IntersectionObserver" in window) {
-      const revealObserver = new IntersectionObserver(
-        (entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              obs.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.12 }
-      );
+    function switchMainTab(tabName) {
+      mainTabBtns.forEach((btn) => {
+        const isActive = btn.dataset.mainTab === tabName;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-selected", isActive ? "true" : "false");
+      });
 
-      document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+      mainTabPanels.forEach((panel) => {
+        panel.classList.toggle("active", panel.id === "panel-" + tabName);
+      });
 
-      // انیمیشن نمودار رشد فروش لیلی بختیاری
+      if (tabName === "cases") {
+        triggerGrowthChart();
+      }
+    }
+
+    mainTabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchMainTab(btn.dataset.mainTab);
+      });
+    });
+
+    document.querySelectorAll(".js-switch-main-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchMainTab(btn.dataset.target);
+        document.querySelector(".main-tabs-wrap").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    // مدیریت فیلتر دسته‌بندی پروژه‌ها
+    const filterPills = document.querySelectorAll(".filter-pill");
+    const caseCards = document.querySelectorAll(".case-card");
+
+    filterPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        const filter = pill.dataset.filter;
+        filterPills.forEach((p) => p.classList.remove("active"));
+        pill.classList.add("active");
+
+        caseCards.forEach((card) => {
+          const cats = (card.dataset.category || "").split(" ");
+          const show = filter === "all" || cats.includes(filter);
+          card.classList.toggle("hidden-by-filter", !show);
+        });
+      });
+    });
+
+    // مدیریت تب‌های داخلی هر کارت پروژه
+    caseCards.forEach((card) => {
+      const subBtns = card.querySelectorAll(".subtab-btn");
+      const subPanels = card.querySelectorAll(".subtab-panel");
+
+      function openSubtab(name) {
+        subBtns.forEach((b) => b.classList.toggle("active", b.dataset.subtab === name));
+        subPanels.forEach((p) => p.classList.toggle("active", p.dataset.subpanel === name));
+        if (name === "overview") {
+          triggerGrowthChart();
+        }
+      }
+
+      subBtns.forEach((btn) => {
+        btn.addEventListener("click", () => openSubtab(btn.dataset.subtab));
+      });
+
+      // کلیک روی پیش‌نمایش ویدیو به جای خروج از سایت، تب مستندات همان کارت را باز می‌کند
+      const assetTrigger = card.querySelector(".js-open-card-assets");
+      if (assetTrigger) {
+        assetTrigger.addEventListener("click", () => openSubtab("assets"));
+      }
+    });
+
+    // انیمیشن نمودار رشد فروش
+    function triggerGrowthChart() {
       const growthChart = document.getElementById("growthChart");
-      if (growthChart) {
-        const chartObserver = new IntersectionObserver(
-          (entries, obs) => {
+      if (!growthChart) return;
+      if ("IntersectionObserver" in window) {
+        const obs = new IntersectionObserver(
+          (entries, observer) => {
             entries.forEach((entry) => {
               if (entry.isIntersecting) {
                 growthChart.classList.add("animated");
-                obs.unobserve(entry.target);
+                observer.unobserve(entry.target);
               }
             });
           },
-          { threshold: 0.25 }
+          { threshold: 0.2 }
         );
-        chartObserver.observe(growthChart);
+        obs.observe(growthChart);
+      } else {
+        growthChart.classList.add("animated");
       }
-
-      // اجرای شمارنده بالای صفحه
-      document.querySelectorAll("[data-counter]").forEach((el) => animateCounter(el));
-    } else {
-      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
-      const growthChart = document.getElementById("growthChart");
-      if (growthChart) growthChart.classList.add("animated");
     }
 
-    // مدیریت کلیک روی لینک‌های نمونه‌کار و پیش‌نمایش ویدیو
-    const modal = document.getElementById("linkModal");
-    const modalTitle = document.getElementById("modalTitle");
-    const modalDesc = document.getElementById("modalDesc");
-    const modalWhatsappBtn = document.getElementById("modalWhatsappBtn");
-    const closeModalBtn = document.getElementById("closeModalBtn");
+    // مدیریت آکاردئون سؤالات پرتکرار
+    const accItems = document.querySelectorAll(".acc-item");
+    function syncAccordionHeights() {
+      accItems.forEach((item) => {
+        const body = item.querySelector(".acc-body");
+        if (item.classList.contains("open")) {
+          body.style.maxHeight = body.scrollHeight + "px";
+        } else {
+          body.style.maxHeight = "0px";
+        }
+      });
+    }
 
-    document.querySelectorAll(".case-link").forEach((linkEl) => {
-      const key = linkEl.dataset.project;
-      const projectTitle = linkEl.dataset.title;
-      const targetUrl = (PROJECT_LINKS[key] || "").trim();
-
-      if (targetUrl) {
-        linkEl.href = targetUrl;
-        linkEl.target = "_blank";
-        linkEl.rel = "noopener noreferrer";
-      } else {
-        linkEl.addEventListener("click", (e) => {
-          e.preventDefault();
-          modalTitle.textContent = "نمونه‌کار پروژه " + projectTitle;
-          modalDesc.textContent = "فایل‌ها و ویدیوهای منتخب پروژه «" + projectTitle + "» آماده ارسال است. برای مشاهده مستقیم، در واتساپ پیام دهید.";
-          const msg = encodeURIComponent("سلام آقای سجادیان، از طریق پورتفولیو پیام می‌دهم. مایل به مشاهده نمونه‌کار پروژه " + projectTitle + " هستم.");
-          modalWhatsappBtn.href = "https://wa.me/" + PHONE_INTL + "?text=" + msg;
-          modal.classList.add("open");
+    accItems.forEach((item) => {
+      const trigger = item.querySelector(".acc-trigger");
+      trigger.addEventListener("click", () => {
+        const willOpen = !item.classList.contains("open");
+        accItems.forEach((other) => {
+          other.classList.remove("open");
+          other.querySelector(".acc-trigger").setAttribute("aria-expanded", "false");
         });
+        if (willOpen) {
+          item.classList.add("open");
+          trigger.setAttribute("aria-expanded", "true");
+        }
+        syncAccordionHeights();
+      });
+    });
+
+    // بزرگ‌نمایی تصاویر داخل صفحه (لایت‌باکس)
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    document.addEventListener("click", (e) => {
+      if (e.target.classList && e.target.classList.contains("js-zoomable")) {
+        lightboxImg.src = e.target.src;
+        lightboxImg.alt = e.target.alt || "تصویر";
+        lightbox.classList.add("open");
       }
     });
 
-    closeModalBtn.addEventListener("click", () => modal.classList.remove("open"));
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) modal.classList.remove("open");
+    lightboxClose.addEventListener("click", () => lightbox.classList.remove("open"));
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.classList.remove("open");
     });
 
-    // دکمه ذخیره مستقیم شماره در مخاطبین گوشی (vCard)
-    document.getElementById("saveContactBtn").addEventListener("click", () => {
+    // ذخیره مستقیم شماره در مخاطبین گوشی
+    function downloadVCard() {
       const vcard = [
         "BEGIN:VCARD",
         "VERSION:3.0",
@@ -1622,7 +2317,21 @@
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
+    }
+
+    document.getElementById("saveContactBtn").addEventListener("click", downloadVCard);
+    document.querySelectorAll(".js-save-contact").forEach((btn) => {
+      btn.addEventListener("click", downloadVCard);
     });
+
+    // اجرای اولیه انیمیشن‌ها
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!prefersReduced) {
+      document.querySelectorAll("[data-counter]").forEach((el) => animateCounter(el));
+    }
+    triggerGrowthChart();
+    syncAccordionHeights();
+    window.addEventListener("resize", syncAccordionHeights);
   </script>
 </body>
 </html>
