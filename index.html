@@ -414,7 +414,7 @@
     .cases-list {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 18px;
       margin-bottom: 24px;
     }
 
@@ -422,7 +422,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 20px;
+      overflow: hidden;
       box-shadow: var(--shadow-sm);
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
@@ -435,6 +435,73 @@
       background: linear-gradient(160deg, #001F1B 0%, #003731 100%);
       color: #F4F8F7;
       border-color: #0A4F47;
+    }
+
+    /* تصویر اولِ هر کارت (بنر کاور بالای کارت) */
+    .card-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-soft);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-card.featured .card-cover-wrap {
+      background: #002420;
+      border-bottom-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .card-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+      transition: transform 0.4s ease;
+    }
+
+    .card-cover-wrap:hover .card-cover-img {
+      transform: scale(1.025);
+    }
+
+    .card-cover-pill {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0, 36, 32, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .card-cover-zoom {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(0, 36, 32, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: #E8F4F2;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      pointer-events: none;
+    }
+
+    .case-card-inner {
+      padding: 18px 20px 20px;
     }
 
     .case-top {
@@ -582,51 +649,6 @@
       display: block;
     }
 
-    /* بنر تصویری آماده در هر کارت (در صورت نبود فایل بدون خطا مخفی می‌شود) */
-    .media-banner-wrap {
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      margin-bottom: 12px;
-      background: var(--surface-soft);
-      position: relative;
-    }
-
-    .case-card.featured .media-banner-wrap {
-      border-color: rgba(255, 255, 255, 0.14);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .media-banner {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      display: block;
-      cursor: zoom-in;
-      transition: transform 0.35s ease;
-    }
-
-    .media-banner:hover {
-      transform: scale(1.015);
-    }
-
-    .media-banner-caption {
-      font-size: 11px;
-      color: var(--ink-muted);
-      padding: 7px 11px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-    }
-
-    .case-card.featured .media-banner-caption {
-      background: rgba(0, 22, 19, 0.65);
-      border-top-color: rgba(255, 255, 255, 0.1);
-      color: #A9C7C1;
-    }
-
     /* تایم‌لاین چالش تا اجرا داخل تب دوم هر کارت */
     .story-steps {
       display: flex;
@@ -671,7 +693,7 @@
       color: #DDE8E6;
     }
 
-    /* بخش مستندات و گالری درون‌صفحه‌ای (تب سوم هر کارت) */
+    /* بخش مستندات و محتوا (تب سوم هر کارت) */
     .deliverables-box {
       display: flex;
       flex-direction: column;
@@ -1041,133 +1063,15 @@
       width: 100%;
     }
 
-    /* ========================================
-       ویجت ۴: کارت پیش‌نمایش ویدیوی آموزشی (بهاره صالح‌نیا)
-    ======================================== */
-    .reel-card {
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      overflow: hidden;
-      margin-bottom: 12px;
-      background: #FFFFFF;
-    }
-
-    .reel-preview {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 168px;
-      padding: 14px;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(10, 92, 82, 0.55), transparent 55%),
-        radial-gradient(circle at 85% 80%, rgba(0, 55, 49, 0.78), transparent 50%),
-        linear-gradient(135deg, #001B18 0%, #052B26 100%);
-      color: #FFFFFF;
-      overflow: hidden;
-      cursor: pointer;
-      border: none;
-      width: 100%;
-      text-align: right;
-      font-family: inherit;
-    }
-
-    .reel-preview::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(0, 24, 21, 0.55) 0%, rgba(0, 24, 21, 0.42) 50%, rgba(0, 24, 21, 0.78) 100%);
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    .reel-preview img.reel-cover-img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.68;
-      z-index: 0;
-    }
-
-    .reel-top-row,
-    .reel-center,
-    .reel-bottom-row {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-    }
-
-    .reel-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .reel-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 11px;
-      font-weight: 600;
-      background: rgba(0, 27, 24, 0.68);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      backdrop-filter: blur(6px);
-      padding: 4px 9px;
-      border-radius: 999px;
-      color: #E8F4F2;
-    }
-
-    .reel-center {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 14px 0;
-      gap: 8px;
-    }
-
-    .play-btn-circle {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: rgba(0, 55, 49, 0.94);
-      border: 2px solid rgba(255, 255, 255, 0.85);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #FFFFFF;
-      box-shadow: 0 0 0 8px rgba(139, 228, 215, 0.2);
-      transition: transform 0.2s ease;
-    }
-
-    .reel-preview:hover .play-btn-circle {
-      transform: scale(1.07);
-    }
-
-    .reel-caption {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: #F2F8F7;
-      text-align: center;
-      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
-    }
-
-    .reel-bottom-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 11px;
-      color: #D2E6E2;
-    }
-
+    /* نوار آمار ویدیو برای بهاره صالح‌نیا */
     .reel-stats-bar {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       background: #F6FAF9;
-      border-top: 1px solid var(--border);
+      border: 1px solid var(--green-border);
+      border-radius: 13px;
+      overflow: hidden;
+      margin-bottom: 12px;
     }
 
     .reel-stat {
@@ -1527,6 +1431,7 @@
       .main-tab-btn { font-size: 12px; padding: 9px 4px; }
       .subtab-btn { font-size: 11.2px; }
       .organic-kpi-val { font-size: 11.8px; }
+      .case-card-inner { padding: 16px; }
     }
   </style>
 </head>
@@ -1597,7 +1502,7 @@
     </div>
 
     <!-- ======================================================
-         تب اصلی ۱: پرونده‌های منتخب (همه جزئیات داخل همین صفحه)
+         تب اصلی ۱: پرونده‌های منتخب (تصویر اول بالای هر کارت)
     ====================================================== -->
     <div class="main-tab-panel active" id="panel-cases" role="tabpanel">
       <div class="section-head">
@@ -1617,420 +1522,405 @@
 
         <!-- پرونده ۱: توان ماشین پویا -->
         <article class="case-card featured" data-category="b2b sales">
-          <div class="case-top">
-            <div class="case-meta">
-              <div class="case-meta-row">
-                <span class="case-category">صنعت ماشین‌سازی و خطوط تولید</span>
-                <span class="tenure-pill">۶ سال سابقه همکاری</span>
-              </div>
-              <h3 class="case-title">توان ماشین پویا</h3>
-            </div>
-            <span class="case-badge">جذب خریداران جدی و رشد ارگانیک</span>
+          <!-- تصویر اول کارت -->
+          <div class="card-cover-wrap">
+            <img src="tavan.jpg" alt="نمای نمادین رشد ارگانیک توان ماشین پویا" class="card-cover-img js-zoomable" loading="eager" onerror="this.closest('.card-cover-wrap').style.display='none'" />
+            <span class="card-cover-pill">۶ سال سابقه همکاری</span>
+            <span class="card-cover-zoom">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              بزرگ‌نمایی
+            </span>
           </div>
 
-          <div class="card-subtabs" role="tablist">
-            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
-            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
-            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
-          </div>
-
-          <!-- زیرتب ۱: نتیجه و نمایه -->
-          <div class="subtab-panel active" data-subpanel="overview">
-            <!-- نمودار نمادین رشد ارگانیک و پیوسته در ۴ ماه -->
-            <div class="organic-chart-card" id="organicChart">
-              <div class="organic-chart-head">
-                <span class="organic-chart-title">نمودار نمادین رشد ارگانیک صفحه در ۴ ماه</span>
-                <span class="organic-chart-sub">رشد پیوسته و هدفمند</span>
+          <div class="case-card-inner">
+            <div class="case-top">
+              <div class="case-meta">
+                <div class="case-meta-row">
+                  <span class="case-category">صنعت ماشین‌سازی و خطوط تولید</span>
+                  <span class="tenure-pill">۶ سال سابقه همکاری</span>
+                </div>
+                <h3 class="case-title">توان ماشین پویا</h3>
               </div>
-
-              <div class="organic-svg-wrap">
-                <svg class="organic-svg" viewBox="0 0 320 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار رشد پیوسته و ارگانیک صفحه توان ماشین پویا در چهار ماه تا نزدیک هزار مخاطب هدف">
-                  <defs>
-                    <linearGradient id="organicFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="#8BE4D7" stop-opacity="0.34" />
-                      <stop offset="100%" stop-color="#8BE4D7" stop-opacity="0.0" />
-                    </linearGradient>
-                    <linearGradient id="organicStroke" x1="0" y1="0" x2="1" y2="0">
-                      <stop offset="0%" stop-color="#48A89B" />
-                      <stop offset="100%" stop-color="#8BE4D7" />
-                    </linearGradient>
-                  </defs>
-
-                  <!-- خطوط راهنمای افقی ملایم -->
-                  <line x1="12" y1="22" x2="308" y2="22" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
-                  <line x1="12" y1="56" x2="308" y2="56" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
-                  <line x1="12" y1="90" x2="308" y2="90" stroke="rgba(255,255,255,0.12)" />
-
-                  <!-- سطح زیر منحنی نرم بدون پیک غیرطبیعی -->
-                  <path class="organic-area-path"
-                    d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18 L 304 90 Z"
-                    fill="url(#organicFill)" />
-
-                  <!-- خط روند رشد ارگانیک پیوسته -->
-                  <path class="organic-curve-path"
-                    d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18"
-                    stroke="url(#organicStroke)" stroke-width="3.2" stroke-linecap="round" />
-
-                  <!-- نقاط کلیدی ۴ ماه -->
-                  <circle cx="14" cy="90" r="3.5" fill="#48A89B" />
-                  <circle cx="110" cy="79" r="3.5" fill="#63C2B5" />
-                  <circle cx="206" cy="49" r="3.8" fill="#7BD6C9" />
-                  <circle cx="304" cy="18" r="5" fill="#8BE4D7" stroke="#002420" stroke-width="2" />
-
-                  <!-- برچسب نقطه نهایی -->
-                  <text x="298" y="11" text-anchor="end" fill="#8BE4D7" font-size="10.5" font-weight="700" font-family="Vazirmatn, Tahoma, sans-serif">~۱٬۰۰۰ مخاطب هدف</text>
-                  <text x="16" y="81" text-anchor="start" fill="#8FB3AD" font-size="9.5" font-family="Vazirmatn, Tahoma, sans-serif">شروع فعالیت</text>
-                </svg>
-
-                <div class="organic-axis-labels">
-                  <span>ماه ۱</span>
-                  <span>ماه ۲</span>
-                  <span>ماه ۳</span>
-                  <span>ماه ۴</span>
-                </div>
-              </div>
-
-              <div class="organic-kpis">
-                <div class="organic-kpi">
-                  <span class="organic-kpi-val">۴ ماه</span>
-                  <span class="organic-kpi-lbl">فعالیت منسجم اینستاگرام</span>
-                </div>
-                <div class="organic-kpi">
-                  <span class="organic-kpi-val">قریب ۱٬۰۰۰</span>
-                  <span class="organic-kpi-lbl">مخاطب هدف صنعتی</span>
-                </div>
-                <div class="organic-kpi">
-                  <span class="organic-kpi-val">۱۰۰٪ ارگانیک</span>
-                  <span class="organic-kpi-lbl">محتوای اصیل و تخصصی</span>
-                </div>
-              </div>
+              <span class="case-badge">جذب خریداران جدی و رشد ارگانیک</span>
             </div>
 
-            <!-- بازخورد مدیریت مجموعه -->
-            <div class="proof-chat-box">
-              <div class="proof-chat-header">
-                <div class="proof-sender">
-                  <div class="proof-avatar" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                  </div>
-                  <div class="proof-sender-info">
-                    <span class="proof-sender-name">بازخورد مدیریت مجموعه</span>
-                    <span class="proof-sender-sub">گزارش میدانی پس از نمایشگاه چمران</span>
+            <div class="card-subtabs" role="tablist">
+              <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+              <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+              <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+            </div>
+
+            <!-- زیرتب ۱: نتیجه و نمایه -->
+            <div class="subtab-panel active" data-subpanel="overview">
+              <!-- نمودار نمادین رشد ارگانیک و پیوسته در ۴ ماه -->
+              <div class="organic-chart-card" id="organicChart">
+                <div class="organic-chart-head">
+                  <span class="organic-chart-title">نمودار نمادین رشد ارگانیک صفحه در ۴ ماه</span>
+                  <span class="organic-chart-sub">رشد پیوسته و هدفمند</span>
+                </div>
+
+                <div class="organic-svg-wrap">
+                  <svg class="organic-svg" viewBox="0 0 320 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار رشد پیوسته و ارگانیک صفحه توان ماشین پویا در چهار ماه تا نزدیک هزار مخاطب هدف">
+                    <defs>
+                      <linearGradient id="organicFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#8BE4D7" stop-opacity="0.34" />
+                        <stop offset="100%" stop-color="#8BE4D7" stop-opacity="0.0" />
+                      </linearGradient>
+                      <linearGradient id="organicStroke" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#48A89B" />
+                        <stop offset="100%" stop-color="#8BE4D7" />
+                      </linearGradient>
+                    </defs>
+
+                    <line x1="12" y1="22" x2="308" y2="22" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
+                    <line x1="12" y1="56" x2="308" y2="56" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 4" />
+                    <line x1="12" y1="90" x2="308" y2="90" stroke="rgba(255,255,255,0.12)" />
+
+                    <path class="organic-area-path"
+                      d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18 L 304 90 Z"
+                      fill="url(#organicFill)" />
+
+                    <path class="organic-curve-path"
+                      d="M 14 90 C 65 88, 108 81, 152 67 C 198 52, 244 33, 304 18"
+                      stroke="url(#organicStroke)" stroke-width="3.2" stroke-linecap="round" />
+
+                    <circle cx="14" cy="90" r="3.5" fill="#48A89B" />
+                    <circle cx="110" cy="79" r="3.5" fill="#63C2B5" />
+                    <circle cx="206" cy="49" r="3.8" fill="#7BD6C9" />
+                    <circle cx="304" cy="18" r="5" fill="#8BE4D7" stroke="#002420" stroke-width="2" />
+
+                    <text x="298" y="11" text-anchor="end" fill="#8BE4D7" font-size="10.5" font-weight="700" font-family="Vazirmatn, Tahoma, sans-serif">~۱٬۰۰۰ مخاطب هدف</text>
+                    <text x="16" y="81" text-anchor="start" fill="#8FB3AD" font-size="9.5" font-family="Vazirmatn, Tahoma, sans-serif">شروع فعالیت</text>
+                  </svg>
+
+                  <div class="organic-axis-labels">
+                    <span>ماه ۱</span>
+                    <span>ماه ۲</span>
+                    <span>ماه ۳</span>
+                    <span>ماه ۴</span>
                   </div>
                 </div>
-                <span class="proof-verified">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  نتیجه واقعی
-                </span>
-              </div>
 
-              <div class="chat-bubble">
-                <p>
-                  «خروجی محتواها و تبلیغات این دوره بسیار موفقیت‌آمیز بود؛ چند گروه خریدار جدی که از طریق اینستاگرام با دستگاه‌ها و توضیحات شما آشنا شده بودند، مستقیم برای مذاکره به غرفه مراجعه کردند.»
-                </p>
-                <div class="chat-meta">
-                  <span>تأیید اثربخشی کمپین نمایشگاهی</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8BE4D7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 6 7 17 2 12"></polyline><polyline points="22 10 13 19 11 17"></polyline></svg>
+                <div class="organic-kpis">
+                  <div class="organic-kpi">
+                    <span class="organic-kpi-val">۴ ماه</span>
+                    <span class="organic-kpi-lbl">فعالیت منسجم اینستاگرام</span>
+                  </div>
+                  <div class="organic-kpi">
+                    <span class="organic-kpi-val">قریب ۱٬۰۰۰</span>
+                    <span class="organic-kpi-lbl">مخاطب هدف صنعتی</span>
+                  </div>
+                  <div class="organic-kpi">
+                    <span class="organic-kpi-val">۱۰۰٪ ارگانیک</span>
+                    <span class="organic-kpi-lbl">محتوای اصیل و تخصصی</span>
+                  </div>
                 </div>
               </div>
 
-              <div class="funnel-flow">
-                <span class="funnel-step">محتوای فنی-اقتصادی</span>
-                <span class="funnel-step">غربالگری خریدار</span>
-                <span class="funnel-step highlight">مراجعه جدی به غرفه</span>
-              </div>
-            </div>
+              <!-- بازخورد مدیریت مجموعه -->
+              <div class="proof-chat-box">
+                <div class="proof-chat-header">
+                  <div class="proof-sender">
+                    <div class="proof-avatar" aria-hidden="true">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="proof-sender-info">
+                      <span class="proof-sender-name">بازخورد مدیریت مجموعه</span>
+                      <span class="proof-sender-sub">گزارش میدانی پس از نمایشگاه چمران</span>
+                    </div>
+                  </div>
+                  <span class="proof-verified">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    نتیجه واقعی
+                  </span>
+                </div>
 
-            <p class="case-body">
-              در همکاری شش‌ساله با توان ماشین پویا، فعالیت هدفمند اینستاگرام این مجموعه را طی چهار ماه اخیر به‌صورت ساختاریافته آغاز کردیم. با تکیه بر تولید محتوای اصیل و ارگانیک، ترجمه مزیت‌های فنی به زبان اقتصادی و طراحی قیف غربالگری، رشد پیج کاملاً پیوسته و مشهود پیش رفت و در همین چهار ماه قریب به ۱٬۰۰۰ مخاطب هدف و مرتبط با صنعت جذب شد که خروجی مستقیم آن مراجعه خریداران جدی به غرفه در نمایشگاه چمران بود.
-            </p>
-            <div class="case-tags">
-              <span class="tag">استراتژی جذب لید صنعتی</span>
-              <span class="tag">رشد ارگانیک اینستاگرام</span>
-              <span class="tag">پروپوزال توجیه اقتصادی</span>
-            </div>
-          </div>
+                <div class="chat-bubble">
+                  <p>
+                    «خروجی محتواها و تبلیغات این دوره بسیار موفقیت‌آمیز بود؛ چند گروه خریدار جدی که از طریق اینستاگرام با دستگاه‌ها و توضیحات شما آشنا شده بودند، مستقیم برای مذاکره به غرفه مراجعه کردند.»
+                  </p>
+                  <div class="chat-meta">
+                    <span>تأیید اثربخشی کمپین نمایشگاهی</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8BE4D7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 6 7 17 2 12"></polyline><polyline points="22 10 13 19 11 17"></polyline></svg>
+                  </div>
+                </div>
 
-          <!-- زیرتب ۲: چالش تا اجرا -->
-          <div class="subtab-panel" data-subpanel="story">
-            <div class="story-steps">
-              <div class="story-step">
-                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
-                <p>فروش دستگاه‌های صنعتی چندمیلیاردی با چرخه تصمیم‌گیری طولانی و نیاز به ایجاد اعتماد عمیق در ذهن خریدار صنعتی و سرمایه‌گذار غیرفنی، آن هم در فضایی که حضور دیجیتال از صفر بازطراحی می‌شد.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
-                <p>شروع ساختارمند تولید محتوای اصیل و ارگانیک در اینستاگرام طی چهار ماه، تدوین پروپوزال توجیه اقتصادی و درآمدی برای خطوط تولید، و طراحی قیف غربالگری برای تفکیک کنجکاوان از خریداران واقعی.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۳. خروجی ملموس</span>
-                <p>جذب ارگانیک قریب ۱٬۰۰۰ مخاطب هدف و مرتبط صنعتی در چهار ماه، شناخت عمیق برند پیش از مذاکره و حضور مستقیم خریداران جدی در غرفه نمایشگاه چمران.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- زیرتب ۳: مستندات و محتوا -->
-          <div class="subtab-panel" data-subpanel="assets">
-            <div class="deliverables-box">
-              <!-- تصویر نمادین پروژه (پس از آپلود tavan.jpg در گیت‌هاب خودکار نمایش داده می‌شود) -->
-              <div class="media-banner-wrap">
-                <img src="tavan.jpg" alt="نمای نمادین رشد ارگانیک توان ماشین پویا" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
-                <div class="media-banner-caption">
-                  <span>نمایه بصری مسیر رشد ارگانیک ۴ ماهه</span>
-                  <span>برای بزرگ‌نمایی لمس کنید</span>
+                <div class="funnel-flow">
+                  <span class="funnel-step">محتوای فنی-اقتصادی</span>
+                  <span class="funnel-step">غربالگری خریدار</span>
+                  <span class="funnel-step highlight">مراجعه جدی به غرفه</span>
                 </div>
               </div>
 
-              <ul class="deliverable-list">
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>راه‌اندازی ۴ ماهه تولید محتوای اصیل و ارگانیک و جذب قریب ۱٬۰۰۰ مخاطب هدف صنعتی</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>طراحی نقشه راه سه‌فازی بازاریابی صنعتی و برنامه‌ریزی کمپین نمایشگاهی چمران</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>تدوین سند و پروپوزال توجیه اقتصادی و برآورد درآمدی خطوط تولید</span>
-                </li>
-              </ul>
+              <p class="case-body">
+                در همکاری شش‌ساله با توان ماشین پویا، فعالیت هدفمند اینستاگرام این مجموعه را طی چهار ماه اخیر به‌صورت ساختاریافته آغاز کردیم. با تکیه بر تولید محتوای اصیل و ارگانیک، ترجمه مزیت‌های فنی به زبان اقتصادی و طراحی قیف غربالگری، رشد پیج کاملاً پیوسته و مشهود پیش رفت و در همین چهار ماه قریب به ۱٬۰۰۰ مخاطب هدف و مرتبط با صنعت جذب شد که خروجی مستقیم آن مراجعه خریداران جدی به غرفه در نمایشگاه چمران بود.
+              </p>
+              <div class="case-tags">
+                <span class="tag">استراتژی جذب لید صنعتی</span>
+                <span class="tag">رشد ارگانیک اینستاگرام</span>
+                <span class="tag">پروپوزال توجیه اقتصادی</span>
+              </div>
+            </div>
+
+            <!-- زیرتب ۲: چالش تا اجرا -->
+            <div class="subtab-panel" data-subpanel="story">
+              <div class="story-steps">
+                <div class="story-step">
+                  <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                  <p>فروش دستگاه‌های صنعتی چندمیلیاردی با چرخه تصمیم‌گیری طولانی و نیاز به ایجاد اعتماد عمیق در ذهن خریدار صنعتی و سرمایه‌گذار غیرفنی، آن هم در فضایی که حضور دیجیتال از صفر بازطراحی می‌شد.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                  <p>شروع ساختارمند تولید محتوای اصیل و ارگانیک در اینستاگرام طی چهار ماه، تدوین پروپوزال توجیه اقتصادی و درآمدی برای خطوط تولید، و طراحی قیف غربالگری برای تفکیک کنجکاوان از خریداران واقعی.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۳. خروجی ملموس</span>
+                  <p>جذب ارگانیک قریب ۱٬۰۰۰ مخاطب هدف و مرتبط صنعتی در چهار ماه، شناخت عمیق برند پیش از مذاکره و حضور مستقیم خریداران جدی در غرفه نمایشگاه چمران.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- زیرتب ۳: مستندات و محتوا -->
+            <div class="subtab-panel" data-subpanel="assets">
+              <div class="deliverables-box">
+                <ul class="deliverable-list">
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>راه‌اندازی ۴ ماهه تولید محتوای اصیل و ارگانیک و جذب قریب ۱٬۰۰۰ مخاطب هدف صنعتی</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>طراحی نقشه راه سه‌فازی بازاریابی صنعتی و برنامه‌ریزی کمپین نمایشگاهی چمران</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>تدوین سند و پروپوزال توجیه اقتصادی و برآورد درآمدی خطوط تولید</span>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
         <!-- پرونده ۲: لیلی بختیاری -->
         <article class="case-card" data-category="sales">
-          <div class="case-top">
-            <div class="case-meta">
-              <div class="case-meta-row">
-                <span class="case-category">روانشناسی و خدمات تخصصی</span>
-                <span class="tenure-pill">۷ سال سابقه همکاری</span>
-              </div>
-              <h3 class="case-title">لیلی بختیاری</h3>
-            </div>
-            <span class="case-badge">۲۰۹٪ رشد فروش در ماه اول</span>
+          <!-- تصویر اول کارت -->
+          <div class="card-cover-wrap">
+            <img src="leili.jpg" alt="نمای بصری پروژه لیلی بختیاری" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
+            <span class="card-cover-pill">۷ سال سابقه همکاری</span>
+            <span class="card-cover-zoom">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              بزرگ‌نمایی
+            </span>
           </div>
 
-          <div class="card-subtabs" role="tablist">
-            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
-            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
-            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
-          </div>
+          <div class="case-card-inner">
+            <div class="case-top">
+              <div class="case-meta">
+                <div class="case-meta-row">
+                  <span class="case-category">روانشناسی و خدمات تخصصی</span>
+                  <span class="tenure-pill">۷ سال سابقه همکاری</span>
+                </div>
+                <h3 class="case-title">لیلی بختیاری</h3>
+              </div>
+              <span class="case-badge">۲۰۹٪ رشد فروش در ماه اول</span>
+            </div>
 
-          <div class="subtab-panel active" data-subpanel="overview">
-            <div class="growth-widget" id="growthChart">
-              <div class="growth-head">
-                <span class="growth-title">مقایسه روند فروش پیش و پس از یک ماه اجرا</span>
-                <span class="growth-pill">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-                  بیش از ۳ برابر فروش
-                </span>
+            <div class="card-subtabs" role="tablist">
+              <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+              <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+              <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+            </div>
+
+            <div class="subtab-panel active" data-subpanel="overview">
+              <div class="growth-widget" id="growthChart">
+                <div class="growth-head">
+                  <span class="growth-title">مقایسه روند فروش پیش و پس از یک ماه اجرا</span>
+                  <span class="growth-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                    بیش از ۳ برابر فروش
+                  </span>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-labels">
+                    <span class="bar-name">پیش از ورود ما (محتوای محدود)</span>
+                    <span class="bar-val">سطح پایه</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill before"></div>
+                  </div>
+                </div>
+
+                <div class="bar-row">
+                  <div class="bar-labels">
+                    <span class="bar-name">پایان ماه اول اجرای منسجم</span>
+                    <span class="bar-val after">۲۰۹٪ افزایش فروش</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill after"></div>
+                  </div>
+                </div>
               </div>
 
-              <div class="bar-row">
-                <div class="bar-labels">
-                  <span class="bar-name">پیش از ورود ما (محتوای محدود)</span>
-                  <span class="bar-val">سطح پایه</span>
-                </div>
-                <div class="bar-track">
-                  <div class="bar-fill before"></div>
-                </div>
+              <p class="case-body">
+                این مجموعه پیش از ورود ما در بخش فروش دیجیتال، صفحه اینستاگرام و تعدادی دنبال‌کننده داشت اما به دلیل انتشار بسیار محدود و نبود مسیر فروش منظم، درآمد آن بسیار پایین بود. با یک ماه اجرای منسجم و پرقدرت، ظرفیت نهفته صفحه فعال شد و فروش مجموعه ۲۰۹ درصد رشد کرد.
+              </p>
+              <div class="case-tags">
+                <span class="tag">فعال‌سازی پتانسیل فروش</span>
+                <span class="tag">تولید محتوای مستمر</span>
+                <span class="tag">تبدیل مخاطب به مشتری</span>
               </div>
+            </div>
 
-              <div class="bar-row">
-                <div class="bar-labels">
-                  <span class="bar-name">پایان ماه اول اجرای منسجم</span>
-                  <span class="bar-val after">۲۰۹٪ افزایش فروش</span>
+            <div class="subtab-panel" data-subpanel="story">
+              <div class="story-steps">
+                <div class="story-step">
+                  <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                  <p>وجود پایه مخاطب در اینستاگرام اما انتشار بسیار محدود، نبود برنامه فروش مشخص و درآمد پایین نسبت به پتانسیل واقعی برند.</p>
                 </div>
-                <div class="bar-track">
-                  <div class="bar-fill after"></div>
+                <div class="story-step">
+                  <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                  <p>بازطراحی ساختار محتوا، تدوین تقویم اجرایی پرقدرت و هدایت دقیق مخاطبان موجود به مسیر خرید و دریافت خدمات تخصصی.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۳. خروجی ملموس</span>
+                  <p>رشد ۲۰۹ درصدی فروش (بیش از سه‌برابر شدن درآمد ماهانه) در پایان همان ماه نخست اجرای ساختار جدید در طول همکاری هفت‌ساله ما.</p>
                 </div>
               </div>
             </div>
 
-            <p class="case-body">
-              این مجموعه پیش از ورود ما در بخش فروش دیجیتال، صفحه اینستاگرام و تعدادی دنبال‌کننده داشت اما به دلیل انتشار بسیار محدود و نبود مسیر فروش منظم، درآمد آن بسیار پایین بود. با یک ماه اجرای منسجم و پرقدرت، ظرفیت نهفته صفحه فعال شد و فروش مجموعه ۲۰۹ درصد رشد کرد.
-            </p>
-            <div class="case-tags">
-              <span class="tag">فعال‌سازی پتانسیل فروش</span>
-              <span class="tag">تولید محتوای مستمر</span>
-              <span class="tag">تبدیل مخاطب به مشتری</span>
-            </div>
-          </div>
-
-          <div class="subtab-panel" data-subpanel="story">
-            <div class="story-steps">
-              <div class="story-step">
-                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
-                <p>وجود پایه مخاطب در اینستاگرام اما انتشار بسیار محدود، نبود برنامه فروش مشخص و درآمد پایین نسبت به پتانسیل واقعی برند.</p>
+            <div class="subtab-panel" data-subpanel="assets">
+              <div class="deliverables-box">
+                <ul class="deliverable-list">
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>تحلیل گلوگاه تبدیل دنبال‌کنندگان موجود به مشتری واقعی و پرداخت‌کننده</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>اجرای فشرده یک‌ماهه محتوایی با محوریت اعتمادسازی و هدایت فروش</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>ثبت رشد دقیق ۲۰۹ درصدی فروش نسبت به دوره پیش از اجرا</span>
+                  </li>
+                </ul>
               </div>
-              <div class="story-step">
-                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
-                <p>بازطراحی ساختار محتوا، تدوین تقویم اجرایی پرقدرت و هدایت دقیق مخاطبان موجود به مسیر خرید و دریافت خدمات تخصصی.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۳. خروجی ملموس</span>
-                <p>رشد ۲۰۹ درصدی فروش (بیش از سه‌برابر شدن درآمد ماهانه) در پایان همان ماه نخست اجرای ساختار جدید در طول همکاری هفت‌ساله ما.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="subtab-panel" data-subpanel="assets">
-            <div class="deliverables-box">
-              <!-- تصویر پروژه (پس از آپلود leili.jpg در گیت‌هاب خودکار نمایش داده می‌شود) -->
-              <div class="media-banner-wrap">
-                <img src="leili.jpg" alt="نمای بصری پروژه لیلی بختیاری" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
-                <div class="media-banner-caption">
-                  <span>هویت بصری آرام و حرفه‌ای حوزه روانشناسی</span>
-                  <span>برای بزرگ‌نمایی لمس کنید</span>
-                </div>
-              </div>
-
-              <ul class="deliverable-list">
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>تحلیل گلوگاه تبدیل دنبال‌کنندگان موجود به مشتری واقعی و پرداخت‌کننده</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>اجرای فشرده یک‌ماهه محتوایی با محوریت اعتمادسازی و هدایت فروش</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>ثبت رشد دقیق ۲۰۹ درصدی فروش نسبت به دوره پیش از اجرا</span>
-                </li>
-              </ul>
             </div>
           </div>
         </article>
 
         <!-- پرونده ۳: مجموعه TRK -->
         <article class="case-card" data-category="b2b">
-          <div class="case-top">
-            <div class="case-meta">
-              <div class="case-meta-row">
-                <span class="case-category">خانه هوشمند</span>
-                <span class="tenure-pill">۶ ماه سابقه همکاری</span>
-              </div>
-              <h3 class="case-title">مجموعه <span class="ltr-inline">TRK</span></h3>
-            </div>
-            <span class="case-badge">محتوا و یکپارچه‌سازی برند</span>
+          <!-- تصویر اول کارت -->
+          <div class="card-cover-wrap">
+            <img src="trk.jpg" alt="نمای معماری خانه هوشمند مجموعه TRK" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
+            <span class="card-cover-pill">۶ ماه سابقه همکاری</span>
+            <span class="card-cover-zoom">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              بزرگ‌نمایی
+            </span>
           </div>
 
-          <div class="card-subtabs" role="tablist">
-            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
-            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
-            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
-          </div>
+          <div class="case-card-inner">
+            <div class="case-top">
+              <div class="case-meta">
+                <div class="case-meta-row">
+                  <span class="case-category">خانه هوشمند</span>
+                  <span class="tenure-pill">۶ ماه سابقه همکاری</span>
+                </div>
+                <h3 class="case-title">مجموعه <span class="ltr-inline">TRK</span></h3>
+              </div>
+              <span class="case-badge">محتوا و یکپارچه‌سازی برند</span>
+            </div>
 
-          <div class="subtab-panel active" data-subpanel="overview">
-            <!-- نمای بصری مجموعه TRK (پس از آپلود trk.jpg خودکار فعال می‌شود) -->
-            <div class="media-banner-wrap">
-              <img src="trk.jpg" alt="نمای معماری خانه هوشمند مجموعه TRK" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
-              <div class="media-banner-caption">
-                <span>راهکارهای خانه هوشمند و یکپارچه‌سازی برند <span class="ltr-inline">TRK</span></span>
-                <span>برای بزرگ‌نمایی لمس کنید</span>
+            <div class="card-subtabs" role="tablist">
+              <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+              <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+              <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+            </div>
+
+            <div class="subtab-panel active" data-subpanel="overview">
+              <p class="case-body">
+                در طول شش ماه همکاری با مجموعه <span class="ltr-inline">TRK</span>، در کنار تولید محتوای تبلیغاتی برای معرفی راهکارهای خانه هوشمند، روی سامان‌دهی لحن ارتباطی، مکاتبات رسمی و اسناد تجاری درون‌سازمانی کار کردیم تا برند در تمام نقاط تماس با مشتریان، چهره‌ای منسجم و حرفه‌ای داشته باشد.
+              </p>
+              <div class="case-tags">
+                <span class="tag">تولید محتوای تجاری</span>
+                <span class="tag">یکپارچه‌سازی اسناد سازمانی</span>
+                <span class="tag">هویت ارتباطی برند</span>
               </div>
             </div>
 
-            <p class="case-body">
-              در طول شش ماه همکاری با مجموعه <span class="ltr-inline">TRK</span>، در کنار تولید محتوای تبلیغاتی برای معرفی راهکارهای خانه هوشمند، روی سامان‌دهی لحن ارتباطی، مکاتبات رسمی و اسناد تجاری درون‌سازمانی کار کردیم تا برند در تمام نقاط تماس با مشتریان، چهره‌ای منسجم و حرفه‌ای داشته باشد.
-            </p>
-            <div class="case-tags">
-              <span class="tag">تولید محتوای تجاری</span>
-              <span class="tag">یکپارچه‌سازی اسناد سازمانی</span>
-              <span class="tag">هویت ارتباطی برند</span>
-            </div>
-          </div>
-
-          <div class="subtab-panel" data-subpanel="story">
-            <div class="story-steps">
-              <div class="story-step">
-                <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
-                <p>نیاز به معرفی حرفه‌ای محصولات فنی خانه هوشمند در فضای دیجیتال، هم‌زمان با سامان‌دهی ظاهر و لحن ارتباطات درون‌سازمانی و اداری.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
-                <p>تولید محتوای معرفی راهکارها در کنار استانداردسازی نامه‌ها، مکاتبات تجاری و اقلام ارتباطی مورد استفاده تیم در بازه شش‌ماهه همکاری.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۳. خروجی ملموس</span>
-                <p>شکل‌گیری تصویر یکدست و معتبر از برند <span class="ltr-inline">TRK</span> در هر دو لایه بازاریابی بیرونی و تعاملات تجاری روزمره.</p>
+            <div class="subtab-panel" data-subpanel="story">
+              <div class="story-steps">
+                <div class="story-step">
+                  <span class="story-step-label">۱. وضعیت و چالش اولیه</span>
+                  <p>نیاز به معرفی حرفه‌ای محصولات فنی خانه هوشمند در فضای دیجیتال، هم‌زمان با سامان‌دهی ظاهر و لحن ارتباطات درون‌سازمانی و اداری.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۲. تحلیل و اقدام اجرایی</span>
+                  <p>تولید محتوای معرفی راهکارها در کنار استانداردسازی نامه‌ها، مکاتبات تجاری و اقلام ارتباطی مورد استفاده تیم در بازه شش‌ماهه همکاری.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۳. خروجی ملموس</span>
+                  <p>شکل‌گیری تصویر یکدست و معتبر از برند <span class="ltr-inline">TRK</span> در هر دو لایه بازاریابی بیرونی و تعاملات تجاری روزمره.</p>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="subtab-panel" data-subpanel="assets">
-            <div class="deliverables-box">
-              <ul class="deliverable-list">
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>تولید محتوای معرفی خدمات و تجهیزات خانه هوشمند</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>یکپارچه‌سازی ساختار مکاتبات رسمی و اسناد درون‌سازمانی</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>پشتیبانی اجرایی و بصری در نقاط تماس تجاری برند</span>
-                </li>
-              </ul>
+            <div class="subtab-panel" data-subpanel="assets">
+              <div class="deliverables-box">
+                <ul class="deliverable-list">
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>تولید محتوای معرفی خدمات و تجهیزات خانه هوشمند</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>یکپارچه‌سازی ساختار مکاتبات رسمی و اسناد درون‌سازمانی</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>پشتیبانی اجرایی و بصری در نقاط تماس تجاری برند</span>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
         <!-- پرونده ۴: بهاره صالح‌نیا -->
         <article class="case-card" data-category="media">
-          <div class="case-top">
-            <div class="case-meta">
-              <div class="case-meta-row">
-                <span class="case-category">تولید محتوای آموزشی و رسانه‌ای</span>
-                <span class="tenure-pill">۶ ماه سابقه همکاری</span>
+          <!-- تصویر اول کارت -->
+          <div class="card-cover-wrap">
+            <img src="bahareh.jpg" alt="فضای تولید محتوای آموزشی بهاره صالح‌نیا" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
+            <span class="card-cover-pill">۶ ماه سابقه همکاری</span>
+            <span class="card-cover-zoom">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              بزرگ‌نمایی
+            </span>
+          </div>
+
+          <div class="case-card-inner">
+            <div class="case-top">
+              <div class="case-meta">
+                <div class="case-meta-row">
+                  <span class="case-category">تولید محتوای آموزشی و رسانه‌ای</span>
+                  <span class="tenure-pill">۶ ماه سابقه همکاری</span>
+                </div>
+                <h3 class="case-title">بهاره صالح‌نیا</h3>
               </div>
-              <h3 class="case-title">بهاره صالح‌نیا</h3>
+              <span class="case-badge">۳+ میلیون بازدید ویدیو</span>
             </div>
-            <span class="case-badge">۳+ میلیون بازدید ویدیو</span>
-          </div>
 
-          <div class="card-subtabs" role="tablist">
-            <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
-            <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
-            <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
-          </div>
+            <div class="card-subtabs" role="tablist">
+              <button type="button" class="subtab-btn active" data-subtab="overview">نتیجه و نمایه</button>
+              <button type="button" class="subtab-btn" data-subtab="story">چالش تا اجرا</button>
+              <button type="button" class="subtab-btn" data-subtab="assets">مستندات و محتوا</button>
+            </div>
 
-          <div class="subtab-panel active" data-subpanel="overview">
-            <div class="reel-card">
-              <!-- کلیک روی قاب ویدیو کاربر را بیرون نمی‌برد؛ مستقیم تب مستندات همین کارت را باز می‌کند -->
-              <button type="button" class="reel-preview js-open-card-assets">
-                <!-- تصویر استودیویی تولیدشده (پس از آپلود bahareh.jpg در گیت‌هاب خودکار نمایش داده می‌شود) -->
-                <img src="bahareh.jpg" alt="فضای تولید محتوای آموزشی بهاره صالح‌نیا" class="reel-cover-img" loading="lazy" onerror="this.style.display='none'" />
-
-                <div class="reel-top-row">
-                  <span class="reel-pill">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
-                    ویدیوی آموزشی شاخص
-                  </span>
-                  <span class="reel-pill">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8BE4D7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-                    ۳+ میلیون بازدید
-                  </span>
-                </div>
-
-                <div class="reel-center">
-                  <div class="play-btn-circle" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
-                  </div>
-                  <span class="reel-caption">ایده‌پردازی، ساختار روایت و تولید ویدیوهای آموزشی</span>
-                </div>
-
-                <div class="reel-bottom-row">
-                  <span>صفحه بهاره صالح‌نیا</span>
-                  <span>مشاهده جزئیات در همین صفحه</span>
-                </div>
-              </button>
-
+            <div class="subtab-panel active" data-subpanel="overview">
               <div class="reel-stats-bar">
                 <div class="reel-stat">
                   <span class="reel-stat-val green">۳+ میلیون</span>
@@ -2041,59 +1931,51 @@
                   <span class="reel-stat-lbl">محتوای آموزشی</span>
                 </div>
                 <div class="reel-stat">
-                  <span class="reel-stat-val">۶ ماه</span>
-                  <span class="reel-stat-lbl">همکاری مستمر</span>
+                  <span class="reel-stat-val">ایده تا اجرا</span>
+                  <span class="reel-stat-lbl">ساختار و تولید</span>
+                </div>
+              </div>
+
+              <p class="case-body">
+                در طول شش ماه همکاری مستمر با بهاره صالح‌نیا، در ایده‌پردازی، طراحی ساختار روایت و تولید مجموعه‌ای از ویدیوهای آموزشی مشارکت داشتیم؛ یکی از خروجی‌های شاخص این همکاری بیش از ۳ میلیون بازدید ثبت کرد که بیانگر تسلط ما بر کیفیت بصری و حفظ توجه مخاطب در مقیاس گسترده است.
+              </p>
+              <div class="case-tags">
+                <span class="tag">ایده‌پردازی محتوایی</span>
+                <span class="tag">تولید ویدیوهای آموزشی</span>
+                <span class="tag">استاندارد تولید رسانه‌ای</span>
+              </div>
+            </div>
+
+            <div class="subtab-panel" data-subpanel="story">
+              <div class="story-steps">
+                <div class="story-step">
+                  <span class="story-step-label">۱. نقش و محور همکاری</span>
+                  <p>همکاری نزدیک در اتاق فکر ایده‌پردازی، تبدیل مفاهیم تخصصی به روایت‌های کوتاه آموزشی و اجرای کامل تولید ویدیو.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۲. استاندارد اجرا</span>
+                  <p>طراحی قلاب شروع قوی، ریتم تدوین استاندارد و حفظ نرخ تماشای مخاطب از ثانیه اول تا پایان ویدیو.</p>
+                </div>
+                <div class="story-step">
+                  <span class="story-step-label">۳. خروجی ملموس</span>
+                  <p>تولید مجموعه ویدیوهای آموزشی پرمخاطب و ثبت بیش از ۳ میلیون بازدید واقعی در یکی از ویدیوهای شاخص طی شش ماه همکاری.</p>
                 </div>
               </div>
             </div>
 
-            <p class="case-body">
-              در طول شش ماه همکاری مستمر با بهاره صالح‌نیا، در ایده‌پردازی، طراحی ساختار روایت و تولید مجموعه‌ای از ویدیوهای آموزشی مشارکت داشتیم؛ یکی از خروجی‌های شاخص این همکاری بیش از ۳ میلیون بازدید ثبت کرد که بیانگر تسلط ما بر کیفیت بصری و حفظ توجه مخاطب در مقیاس گسترده است.
-            </p>
-            <div class="case-tags">
-              <span class="tag">ایده‌پردازی محتوایی</span>
-              <span class="tag">تولید ویدیوهای آموزشی</span>
-              <span class="tag">استاندارد تولید رسانه‌ای</span>
-            </div>
-          </div>
-
-          <div class="subtab-panel" data-subpanel="story">
-            <div class="story-steps">
-              <div class="story-step">
-                <span class="story-step-label">۱. نقش و محور همکاری</span>
-                <p>همکاری نزدیک در اتاق فکر ایده‌پردازی، تبدیل مفاهیم تخصصی به روایت‌های کوتاه آموزشی و اجرای کامل تولید ویدیو.</p>
+            <div class="subtab-panel" data-subpanel="assets">
+              <div class="deliverables-box">
+                <ul class="deliverable-list">
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>همکاری در ایده‌پردازی و طراحی ساختار مجموعه‌ای از ویدیوهای آموزشی</span>
+                  </li>
+                  <li>
+                    <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>تولید و اجرای ویدیوی شاخص با بیش از ۳ میلیون بازدید ارگانیک</span>
+                  </li>
+                </ul>
               </div>
-              <div class="story-step">
-                <span class="story-step-label">۲. استاندارد اجرا</span>
-                <p>طراحی قلاب شروع قوی، ریتم تدوین استاندارد و حفظ نرخ تماشای مخاطب از ثانیه اول تا پایان ویدیو.</p>
-              </div>
-              <div class="story-step">
-                <span class="story-step-label">۳. خروجی ملموس</span>
-                <p>تولید مجموعه ویدیوهای آموزشی پرمخاطب و ثبت بیش از ۳ میلیون بازدید واقعی در یکی از ویدیوهای شاخص طی شش ماه همکاری.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="subtab-panel" data-subpanel="assets">
-            <div class="deliverables-box">
-              <div class="media-banner-wrap">
-                <img src="bahareh.jpg" alt="فضای استودیویی تولید محتوای بهاره صالح‌نیا" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
-                <div class="media-banner-caption">
-                  <span>استاندارد تولید ویدیوی آموزشی</span>
-                  <span>برای بزرگ‌نمایی لمس کنید</span>
-                </div>
-              </div>
-
-              <ul class="deliverable-list">
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>همکاری در ایده‌پردازی و طراحی ساختار مجموعه‌ای از ویدیوهای آموزشی</span>
-                </li>
-                <li>
-                  <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span>تولید و اجرای ویدیوی شاخص با بیش از ۳ میلیون بازدید ارگانیک</span>
-                </li>
-              </ul>
             </div>
           </div>
         </article>
@@ -2376,12 +2258,6 @@
       subBtns.forEach((btn) => {
         btn.addEventListener("click", () => openSubtab(btn.dataset.subtab));
       });
-
-      // کلیک روی پیش‌نمایش ویدیو به جای خروج از سایت، تب مستندات همان کارت را باز می‌کند
-      const assetTrigger = card.querySelector(".js-open-card-assets");
-      if (assetTrigger) {
-        assetTrigger.addEventListener("click", () => openSubtab("assets"));
-      }
     });
 
     // انیمیشن نمودارهای رشد (توان ماشین و لیلی بختیاری)
