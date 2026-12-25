@@ -437,62 +437,61 @@
       border-color: #0A4F47;
     }
 
-    /* تصویر اولِ هر کارت (بنر کاور بالای کارت) */
+    /* تصویر اولِ هر کارت (بدون برش و افتادگی لوگو یا اسکرین‌شات) */
     .card-cover-wrap {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9;
-      background: var(--surface-soft);
-      overflow: hidden;
+      background: #FFFFFF;
       border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
 
     .case-card.featured .card-cover-wrap {
-      background: #002420;
+      background: #021C19;
       border-bottom-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .card-cover-wrap.is-logo {
+      padding: 18px 20px;
+      min-height: 150px;
+      background: #FFFFFF;
     }
 
     .card-cover-img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
+      max-height: 310px;
+      object-fit: contain;
       display: block;
       cursor: zoom-in;
-      transition: transform 0.4s ease;
+      transition: transform 0.35s ease;
+    }
+
+    .card-cover-wrap.is-logo .card-cover-img {
+      max-height: 155px;
+      max-width: 82%;
+      width: auto;
     }
 
     .card-cover-wrap:hover .card-cover-img {
-      transform: scale(1.025);
-    }
-
-    .card-cover-pill {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: rgba(0, 36, 32, 0.78);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      pointer-events: none;
+      transform: scale(1.018);
     }
 
     .card-cover-zoom {
       position: absolute;
-      bottom: 10px;
-      left: 10px;
+      bottom: 8px;
+      left: 8px;
       background: rgba(0, 36, 32, 0.72);
       backdrop-filter: blur(6px);
       -webkit-backdrop-filter: blur(6px);
       color: #E8F4F2;
       border: 1px solid rgba(255, 255, 255, 0.18);
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 600;
-      padding: 3px 9px;
+      padding: 2px 8px;
       border-radius: 999px;
       display: inline-flex;
       align-items: center;
@@ -647,6 +646,53 @@
 
     .subtab-panel.active {
       display: block;
+    }
+
+    /* بنر تصویری داخل تب مستندات و محتوا (نمایش کامل بدون برش) */
+    .media-banner-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 6px;
+      background: var(--surface-soft);
+      position: relative;
+    }
+
+    .case-card.featured .media-banner-wrap {
+      border-color: rgba(255, 255, 255, 0.14);
+      background: rgba(0, 22, 19, 0.5);
+    }
+
+    .media-banner {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+      cursor: zoom-in;
+      transition: transform 0.35s ease;
+    }
+
+    .media-banner:hover {
+      transform: scale(1.012);
+    }
+
+    .media-banner-caption {
+      font-size: 11px;
+      color: var(--ink-muted);
+      padding: 7px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .case-card.featured .media-banner-caption {
+      background: rgba(0, 22, 19, 0.72);
+      border-top-color: rgba(255, 255, 255, 0.1);
+      color: #A9C7C1;
     }
 
     /* تایم‌لاین چالش تا اجرا داخل تب دوم هر کارت */
@@ -1407,6 +1453,7 @@
       max-height: 85vh;
       border-radius: 14px;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      background: #FFFFFF;
     }
 
     .lightbox-close {
@@ -1502,7 +1549,7 @@
     </div>
 
     <!-- ======================================================
-         تب اصلی ۱: پرونده‌های منتخب (تصویر اول بالای هر کارت)
+         تب اصلی ۱: پرونده‌های منتخب
     ====================================================== -->
     <div class="main-tab-panel active" id="panel-cases" role="tabpanel">
       <div class="section-head">
@@ -1522,10 +1569,9 @@
 
         <!-- پرونده ۱: توان ماشین پویا -->
         <article class="case-card featured" data-category="b2b sales">
-          <!-- تصویر اول کارت -->
+          <!-- تصویر صفحه اول کارت: tavan intro.png -->
           <div class="card-cover-wrap">
-            <img src="tavan.jpg" alt="نمای نمادین رشد ارگانیک توان ماشین پویا" class="card-cover-img js-zoomable" loading="eager" onerror="this.closest('.card-cover-wrap').style.display='none'" />
-            <span class="card-cover-pill">۶ سال سابقه همکاری</span>
+            <img src="tavan%20intro.png" alt="معرفی توان ماشین پویا" class="card-cover-img js-zoomable" loading="eager" onerror="this.closest('.card-cover-wrap').style.display='none'" />
             <span class="card-cover-zoom">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               بزرگ‌نمایی
@@ -1680,9 +1726,17 @@
               </div>
             </div>
 
-            <!-- زیرتب ۳: مستندات و محتوا -->
+            <!-- زیرتب ۳: مستندات و محتوا (تصویر قبلی tavan.jpg) -->
             <div class="subtab-panel" data-subpanel="assets">
               <div class="deliverables-box">
+                <div class="media-banner-wrap">
+                  <img src="tavan.jpg" alt="مستندات و نمایه توان ماشین پویا" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
+                  <div class="media-banner-caption">
+                    <span>مستندات و نمایه پروژه توان ماشین پویا</span>
+                    <span>برای بزرگ‌نمایی لمس کنید</span>
+                  </div>
+                </div>
+
                 <ul class="deliverable-list">
                   <li>
                     <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -1704,10 +1758,9 @@
 
         <!-- پرونده ۲: لیلی بختیاری -->
         <article class="case-card" data-category="sales">
-          <!-- تصویر اول کارت -->
-          <div class="card-cover-wrap">
-            <img src="leili.jpg" alt="نمای بصری پروژه لیلی بختیاری" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
-            <span class="card-cover-pill">۷ سال سابقه همکاری</span>
+          <!-- تصویر صفحه اول کارت: logo-lili.png -->
+          <div class="card-cover-wrap is-logo">
+            <img src="logo-lili.png" alt="لوگوی برند لیلی بختیاری" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
             <span class="card-cover-zoom">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               بزرگ‌نمایی
@@ -1790,8 +1843,17 @@
               </div>
             </div>
 
+            <!-- زیرتب ۳: مستندات و محتوا (تصویر قبلی leili.jpg) -->
             <div class="subtab-panel" data-subpanel="assets">
               <div class="deliverables-box">
+                <div class="media-banner-wrap">
+                  <img src="leili.jpg" alt="مستندات و نمایه پروژه لیلی بختیاری" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
+                  <div class="media-banner-caption">
+                    <span>مستندات و نمایه پروژه لیلی بختیاری</span>
+                    <span>برای بزرگ‌نمایی لمس کنید</span>
+                  </div>
+                </div>
+
                 <ul class="deliverable-list">
                   <li>
                     <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -1813,10 +1875,9 @@
 
         <!-- پرونده ۳: مجموعه TRK -->
         <article class="case-card" data-category="b2b">
-          <!-- تصویر اول کارت -->
-          <div class="card-cover-wrap">
-            <img src="trk.jpg" alt="نمای معماری خانه هوشمند مجموعه TRK" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
-            <span class="card-cover-pill">۶ ماه سابقه همکاری</span>
+          <!-- تصویر صفحه اول کارت: trk logo.jpg -->
+          <div class="card-cover-wrap is-logo">
+            <img src="trk%20logo.jpg" alt="لوگوی مجموعه TRK" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
             <span class="card-cover-zoom">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               بزرگ‌نمایی
@@ -1869,8 +1930,17 @@
               </div>
             </div>
 
+            <!-- زیرتب ۳: مستندات و محتوا (تصویر قبلی trk.jpg) -->
             <div class="subtab-panel" data-subpanel="assets">
               <div class="deliverables-box">
+                <div class="media-banner-wrap">
+                  <img src="trk.jpg" alt="مستندات و صفحه مجموعه TRK" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
+                  <div class="media-banner-caption">
+                    <span>مستندات و نمایه مجموعه <span class="ltr-inline">TRK</span></span>
+                    <span>برای بزرگ‌نمایی لمس کنید</span>
+                  </div>
+                </div>
+
                 <ul class="deliverable-list">
                   <li>
                     <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -1892,10 +1962,9 @@
 
         <!-- پرونده ۴: بهاره صالح‌نیا -->
         <article class="case-card" data-category="media">
-          <!-- تصویر اول کارت -->
+          <!-- تصویر صفحه اول کارت: bahare page.jpg -->
           <div class="card-cover-wrap">
-            <img src="bahareh.jpg" alt="فضای تولید محتوای آموزشی بهاره صالح‌نیا" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
-            <span class="card-cover-pill">۶ ماه سابقه همکاری</span>
+            <img src="bahare%20page.jpg" alt="صفحه بهاره صالح‌نیا" class="card-cover-img js-zoomable" loading="lazy" onerror="this.closest('.card-cover-wrap').style.display='none'" />
             <span class="card-cover-zoom">
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               بزرگ‌نمایی
@@ -1963,8 +2032,17 @@
               </div>
             </div>
 
+            <!-- زیرتب ۳: مستندات و محتوا (تصویر قبلی bahareh.jpg) -->
             <div class="subtab-panel" data-subpanel="assets">
               <div class="deliverables-box">
+                <div class="media-banner-wrap">
+                  <img src="bahareh.jpg" alt="مستندات تولید محتوای آموزشی بهاره صالح‌نیا" class="media-banner js-zoomable" loading="lazy" onerror="this.closest('.media-banner-wrap').style.display='none'" />
+                  <div class="media-banner-caption">
+                    <span>مستندات و استاندارد تولید ویدیوی آموزشی</span>
+                    <span>برای بزرگ‌نمایی لمس کنید</span>
+                  </div>
+                </div>
+
                 <ul class="deliverable-list">
                   <li>
                     <svg class="deliverable-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"></polyline></svg>
